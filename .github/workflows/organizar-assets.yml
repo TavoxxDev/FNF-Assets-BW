@@ -1,0 +1,74 @@
+name: Organizar assets originais FNF
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/organizar-assets.yml
+permissions:
+  contents: write
+jobs:
+  organizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Obter a fonte original verificada
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse --branch master https://github.com/luckydog7/luckydog7.github.io.git /tmp/fnf-original
+          test "$(git -C /tmp/fnf-original rev-parse HEAD^{tree})" = "a52cfb5aa361bc629a32e8f85cb255bb5decf2c1"
+          git -C /tmp/fnf-original sparse-checkout set funkinmobile/game/assets
+      - name: Separar por categoria
+        run: |
+          python - <<"PY"
+          from pathlib import Path
+          import shutil, re, json, hashlib
+          src=Path("/tmp/fnf-original/funkinmobile/game/assets")
+          root=Path("Assets")
+          entries=[]
+          names=re.compile(r"^(boyfriend|daddy|gf|pico|mom|monster|spooky|bf|senpai|spirit|parents)",re.I)
+          for f in sorted(src.rglob("*")):
+              if not f.is_file():
+                  continue
+              r=f.relative_to(src)
+              p=r.parts
+              if p[0]=="images" and len(p)>1 and p[1]=="menucharacter":
+                  dest=root/"characters"/"menu"/Path(*p[2:])
+              elif p[0]=="images":
+                  dest=root/"menu"/"original"/Path(*p[1:])
+              elif len(p)>1 and p[1]=="images" and (p[0]=="shared" or p[0].startswith("week")):
+                  character=bool(names.match(f.name)) or (len(p)>2 and p[2]=="gf")
+                  dest=root/("characters" if character else "images")/r
+              elif p[0] in ("songs","music") or (len(p)>1 and p[1]=="music"):
+                  dest=root/"music"/r
+              elif p[0]=="sounds" or (len(p)>1 and p[1]=="sounds"):
+                  dest=root/"sounds"/r
+              elif p[0]=="data" or (len(p)>1 and p[1]=="data"):
+                  dest=root/"data"/r
+              elif p[0]=="fonts":
+                  dest=root/"fonts"/Path(*p[1:])
+              else:
+                  dest=root/"other"/r
+              if dest.exists():
+                  raise RuntimeError("Caminho repetido: "+str(dest))
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              shutil.copyfile(f,dest)
+              data=dest.read_bytes()
+              blob=hashlib.sha1(("blob "+str(len(data))+"\0").encode()+data).hexdigest()
+              entries.append({"original":str(r),"arquivo":str(dest),"git_blob_sha1":blob,"bytes":len(data)})
+          assert len(entries)==416, len(entries)
+          menu=root/"menu"/"rgba"
+          menu.mkdir(parents=True,exist_ok=True)
+          for name in ["GF_DANCE_TITLE.rgba","LOGO.rgba","MENU_ATLAS.rgba","MENU_BG.rgba","NEWGROUNDS.rgba","TITLE_ENTER.rgba"]:
+              shutil.move(name,menu/name)
+          (root/"manifesto.json").write_text(json.dumps(entries,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          Path("README.md").write_text("# FNF Assets BW\n\nAssets originais do FNF Mobile organizados em `Assets/`.\n\n- `menu/`: menu original e sprites RGBA usados no Rustudio\n- `characters/`: personagens\n- `images/`: cenários e outras imagens\n- `music/`: músicas e faixas\n- `sounds/`: efeitos sonoros\n- `data/`: dados e notas das músicas\n- `fonts/`: fontes\n- `other/`: outros arquivos originais\n\nO `manifesto.json` registra a origem de cada arquivo. A branch `assets` mantém os links usados pelo jogo.\n\nFonte: https://randomana.itch.io/fnf-mobile\n",encoding="utf-8")
+          print("Arquivos originais:",len(entries),"mais 6 sprites RGBA")
+          PY
+      - name: Publicar pastas
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git rm -f .github/workflows/mostrar-assets.yml
+          git add -A
+          git diff --cached --quiet || git commit -m "Organizar assets originais em pastas"
+          git push origin HEAD:main
