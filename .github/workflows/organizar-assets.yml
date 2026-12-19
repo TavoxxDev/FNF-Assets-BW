@@ -15,7 +15,7 @@ jobs:
       - name: Obter a fonte original verificada
         run: |
           git clone --depth 1 --filter=blob:none --sparse --branch master https://github.com/luckydog7/luckydog7.github.io.git /tmp/fnf-original
-          test "$(git -C /tmp/fnf-original rev-parse HEAD^{tree})" = "a52cfb5aa361bc629a32e8f85cb255bb5decf2c1"
+          test "$(git -C /tmp/fnf-original rev-parse HEAD)" = "a52cfb5aa361bc629a32e8f85cb255bb5decf2c1"
           git -C /tmp/fnf-original sparse-checkout set funkinmobile/game/assets
       - name: Separar por categoria
         run: |
