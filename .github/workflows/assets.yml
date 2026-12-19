@@ -1,0 +1,41 @@
+name: Gerar assets FNF
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar Pillow
+        run: python -m pip install Pillow
+      - name: Preparar imagens originais
+        run: |
+          mkdir -p /tmp/fnf-output
+          python - <<'PY'
+          import io, os, urllib.request
+          from PIL import Image
+          base = "https://html-classic.itch.zone/html/4459499/luckydog7.github.io-master/funkinmobile/game/assets/images/"
+          files = {"MENU_BG": ("menuBG.png", (1024,581)), "LOGO": ("logoBumpin.png", (1024,1024)), "GF_DANCE_TITLE": ("gfDanceTitle.png", (1024,1024)), "TITLE_ENTER": ("titleEnter.png", (1024,1024)), "MENU_ATLAS": ("FNF_main_menu_assets.png", (1024,1024)), "NEWGROUNDS": ("newgrounds_logo.png", (362,350))}
+          for dest, (src, size) in files.items():
+              with urllib.request.urlopen(base + src, timeout=90) as response:
+                  image = Image.open(io.BytesIO(response.read())).convert("RGBA")
+                  if image.size != size: image = image.resize(size, Image.Resampling.LANCZOS)
+                  raw = image.tobytes()
+                  assert len(raw) == size[0] * size[1] * 4
+                  with open("/tmp/fnf-output/" + dest + ".rgba", "wb") as f: f.write(raw)
+                  print(dest, len(raw))
+          PY
+      - name: Publicar arquivos
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git checkout --orphan assets
+          git rm -rf . || true
+          cp /tmp/fnf-output/*.rgba .
+          git add *.rgba
+          git commit -m "Publicar sprites RGBA do FNF"
+          git push origin assets --force
