@@ -1,0 +1,2498 @@
+[
+  {
+    "original": "aboutmod.txt",
+    "arquivo": "Assets/other/aboutmod.txt",
+    "git_blob_sha1": "5e726aa3175a9311ccce3e0af09f67a95a6d45d7",
+    "bytes": 15
+  },
+  {
+    "original": "data/blammed/blammed-easy.json",
+    "arquivo": "Assets/data/data/blammed/blammed-easy.json",
+    "git_blob_sha1": "26dc8fe326103877bbf01c2b1760da2dbcd63ddd",
+    "bytes": 26016
+  },
+  {
+    "original": "data/blammed/blammed-hard.json",
+    "arquivo": "Assets/data/data/blammed/blammed-hard.json",
+    "git_blob_sha1": "e590092ffc220589db101d244f955b19fe24227e",
+    "bytes": 35763
+  },
+  {
+    "original": "data/blammed/blammed.json",
+    "arquivo": "Assets/data/data/blammed/blammed.json",
+    "git_blob_sha1": "875ae6acc60b87f990e1f97c2eba98ebfbed4f4c",
+    "bytes": 29758
+  },
+  {
+    "original": "data/bopeebo/bopeebo-easy.json",
+    "arquivo": "Assets/data/data/bopeebo/bopeebo-easy.json",
+    "git_blob_sha1": "d6ed250942682b2994f08d4e47e024dbba5ded51",
+    "bytes": 4373
+  },
+  {
+    "original": "data/bopeebo/bopeebo-hard.json",
+    "arquivo": "Assets/data/data/bopeebo/bopeebo-hard.json",
+    "git_blob_sha1": "0d3a484df238f584bfb3549203c73ddfdca1e627",
+    "bytes": 4375
+  },
+  {
+    "original": "data/bopeebo/bopeebo.json",
+    "arquivo": "Assets/data/data/bopeebo/bopeebo.json",
+    "git_blob_sha1": "d6ed250942682b2994f08d4e47e024dbba5ded51",
+    "bytes": 4373
+  },
+  {
+    "original": "data/characterList.txt",
+    "arquivo": "Assets/data/data/characterList.txt",
+    "git_blob_sha1": "dca94b8e8ed4fe0f8bf431a89391fd5120bdd75e",
+    "bytes": 146
+  },
+  {
+    "original": "data/cocoa/cocoa-easy.json",
+    "arquivo": "Assets/data/data/cocoa/cocoa-easy.json",
+    "git_blob_sha1": "fc1e1885e075cac09c534a239c85a8661579bc5f",
+    "bytes": 18245
+  },
+  {
+    "original": "data/cocoa/cocoa-hard.json",
+    "arquivo": "Assets/data/data/cocoa/cocoa-hard.json",
+    "git_blob_sha1": "038c60a80826e2d35210a9d96d570c55cbba8099",
+    "bytes": 22841
+  },
+  {
+    "original": "data/cocoa/cocoa.json",
+    "arquivo": "Assets/data/data/cocoa/cocoa.json",
+    "git_blob_sha1": "89f6bcd841cd392d316fcc010cc1cea67e116374",
+    "bytes": 20141
+  },
+  {
+    "original": "data/controls.txt",
+    "arquivo": "Assets/data/data/controls.txt",
+    "git_blob_sha1": "7db8a8a86b56631890320c9a16152715c8ef7dbc",
+    "bytes": 324
+  },
+  {
+    "original": "data/dadbattle/dadbattle-easy.json",
+    "arquivo": "Assets/data/data/dadbattle/dadbattle-easy.json",
+    "git_blob_sha1": "17b974740c03bfecda44a26cebae8a8d0e3bb3b1",
+    "bytes": 18768
+  },
+  {
+    "original": "data/dadbattle/dadbattle-hard.json",
+    "arquivo": "Assets/data/data/dadbattle/dadbattle-hard.json",
+    "git_blob_sha1": "833388e8cb6e0947e88919c16f059f9dc91110bb",
+    "bytes": 23296
+  },
+  {
+    "original": "data/dadbattle/dadbattle.json",
+    "arquivo": "Assets/data/data/dadbattle/dadbattle.json",
+    "git_blob_sha1": "74fcab6f9632f97aa499a24f05d9c92217a0aa43",
+    "bytes": 20149
+  },
+  {
+    "original": "data/data-goes-here.txt",
+    "arquivo": "Assets/data/data/data-goes-here.txt",
+    "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "bytes": 0
+  },
+  {
+    "original": "data/eggnog/eggnog-easy.json",
+    "arquivo": "Assets/data/data/eggnog/eggnog-easy.json",
+    "git_blob_sha1": "ba02874ce9397b6c2616ecd6623009bd51a6ca1c",
+    "bytes": 21848
+  },
+  {
+    "original": "data/eggnog/eggnog-hard.json",
+    "arquivo": "Assets/data/data/eggnog/eggnog-hard.json",
+    "git_blob_sha1": "9eb10eb518d25a31c1bb2a2432e18664674c3d23",
+    "bytes": 141118
+  },
+  {
+    "original": "data/eggnog/eggnog.json",
+    "arquivo": "Assets/data/data/eggnog/eggnog.json",
+    "git_blob_sha1": "3aebf1727a1ae7e631efffde1fe1853bb0bb9dae",
+    "bytes": 23782
+  },
+  {
+    "original": "data/freeplaySonglist.txt",
+    "arquivo": "Assets/data/data/freeplaySonglist.txt",
+    "git_blob_sha1": "1b5bac2cdf41c6bcfca189dbdc761da218839583",
+    "bytes": 8
+  },
+  {
+    "original": "data/fresh/fresh-easy.json",
+    "arquivo": "Assets/data/data/fresh/fresh-easy.json",
+    "git_blob_sha1": "1099bdccf6ef774672430294ab2a5a8190c18579",
+    "bytes": 11764
+  },
+  {
+    "original": "data/fresh/fresh-hard.json",
+    "arquivo": "Assets/data/data/fresh/fresh-hard.json",
+    "git_blob_sha1": "377dd4e4969c75daef668fcfdce423218dc2fd96",
+    "bytes": 12789
+  },
+  {
+    "original": "data/fresh/fresh.json",
+    "arquivo": "Assets/data/data/fresh/fresh.json",
+    "git_blob_sha1": "51fc079bef17bcce80b53ec4470699c91fdabcf9",
+    "bytes": 12560
+  },
+  {
+    "original": "data/high/high-easy.json",
+    "arquivo": "Assets/data/data/high/high-easy.json",
+    "git_blob_sha1": "a5ec5d3e6ddc9e8b0d408daca6d47aa8f9253f30",
+    "bytes": 22690
+  },
+  {
+    "original": "data/high/high-hard.json",
+    "arquivo": "Assets/data/data/high/high-hard.json",
+    "git_blob_sha1": "78d15d0a2350f094084b7d4069a73ee0df8ad23f",
+    "bytes": 26047
+  },
+  {
+    "original": "data/high/high.json",
+    "arquivo": "Assets/data/data/high/high.json",
+    "git_blob_sha1": "bd63437b3be6bbe6f72cfff48fe46ea8a2cfbf47",
+    "bytes": 24257
+  },
+  {
+    "original": "data/introText.txt",
+    "arquivo": "Assets/data/data/introText.txt",
+    "git_blob_sha1": "8e2a6ba8957b6dcdbc5d095acd0a4b95e9a5fe61",
+    "bytes": 1260
+  },
+  {
+    "original": "data/main-view.xml",
+    "arquivo": "Assets/data/data/main-view.xml",
+    "git_blob_sha1": "cafcff6c3272b5907df3494f1f624820a5354cef",
+    "bytes": 123
+  },
+  {
+    "original": "data/milf/milf-easy.json",
+    "arquivo": "Assets/data/data/milf/milf-easy.json",
+    "git_blob_sha1": "464bad7d13f063c5e21b47a7ca621b98d5cb60d2",
+    "bytes": 44166
+  },
+  {
+    "original": "data/milf/milf-hard.json",
+    "arquivo": "Assets/data/data/milf/milf-hard.json",
+    "git_blob_sha1": "f3dc3edecda5f052f451ce034e3194e5e185df05",
+    "bytes": 52704
+  },
+  {
+    "original": "data/milf/milf.json",
+    "arquivo": "Assets/data/data/milf/milf.json",
+    "git_blob_sha1": "5123bf7c89f1f00a5117305a7e0842362d560b4f",
+    "bytes": 46976
+  },
+  {
+    "original": "data/monster/monster-easy.json",
+    "arquivo": "Assets/data/data/monster/monster-easy.json",
+    "git_blob_sha1": "d5cd7682401a24d8674f69422b1dff420e05c837",
+    "bytes": 11977
+  },
+  {
+    "original": "data/monster/monster-hard.json",
+    "arquivo": "Assets/data/data/monster/monster-hard.json",
+    "git_blob_sha1": "e56fda1a665e4c133067991e6bf5df1acd663e56",
+    "bytes": 13965
+  },
+  {
+    "original": "data/monster/monster.json",
+    "arquivo": "Assets/data/data/monster/monster.json",
+    "git_blob_sha1": "a4d735987cab2797eed9000500cd926d72d8876f",
+    "bytes": 13247
+  },
+  {
+    "original": "data/philly/philly-easy.json",
+    "arquivo": "Assets/data/data/philly/philly-easy.json",
+    "git_blob_sha1": "bfd64a68b8b02c102e55b58b71699bb87543ac2e",
+    "bytes": 25122
+  },
+  {
+    "original": "data/philly/philly-hard.json",
+    "arquivo": "Assets/data/data/philly/philly-hard.json",
+    "git_blob_sha1": "32d7035e9de01545593b99a99a7913d73696684e",
+    "bytes": 37051
+  },
+  {
+    "original": "data/philly/philly.json",
+    "arquivo": "Assets/data/data/philly/philly.json",
+    "git_blob_sha1": "f29195a7f24f0dc9ee4ad73e5bd7c9a008e892ba",
+    "bytes": 29479
+  },
+  {
+    "original": "data/pico/pico-easy.json",
+    "arquivo": "Assets/data/data/pico/pico-easy.json",
+    "git_blob_sha1": "824a8e111d57fb35b681031fa39f4800a06a1782",
+    "bytes": 16714
+  },
+  {
+    "original": "data/pico/pico-hard.json",
+    "arquivo": "Assets/data/data/pico/pico-hard.json",
+    "git_blob_sha1": "b094c687486a52bcd383f802db745a58016f906f",
+    "bytes": 19717
+  },
+  {
+    "original": "data/pico/pico.json",
+    "arquivo": "Assets/data/data/pico/pico.json",
+    "git_blob_sha1": "5ce3b317f13fa40ff7b1fabfe6711ce866520b90",
+    "bytes": 18465
+  },
+  {
+    "original": "data/ridge/ridge.json",
+    "arquivo": "Assets/data/data/ridge/ridge.json",
+    "git_blob_sha1": "33537a6137952044d1dc6605cb9079b5dea46ab2",
+    "bytes": 22981
+  },
+  {
+    "original": "data/roses/roses-easy.json",
+    "arquivo": "Assets/data/data/roses/roses-easy.json",
+    "git_blob_sha1": "874f9a6627b42f0b54299cf7b0aeb196c3d03884",
+    "bytes": 18012
+  },
+  {
+    "original": "data/roses/roses-hard.json",
+    "arquivo": "Assets/data/data/roses/roses-hard.json",
+    "git_blob_sha1": "ba822b0d0308384a8f21fe75befc77b0df407b0a",
+    "bytes": 22812
+  },
+  {
+    "original": "data/roses/roses.json",
+    "arquivo": "Assets/data/data/roses/roses.json",
+    "git_blob_sha1": "ae7ae5a6cd5bf6f7db5dbbdb2b7099ac2b2efc1d",
+    "bytes": 20774
+  },
+  {
+    "original": "data/roses/rosesDialogue.txt",
+    "arquivo": "Assets/data/data/roses/rosesDialogue.txt",
+    "git_blob_sha1": "63a60f81b441ba738a1d402538699e8a88e79638",
+    "bytes": 153
+  },
+  {
+    "original": "data/satin-panties/satin-panties-easy.json",
+    "arquivo": "Assets/data/data/satin-panties/satin-panties-easy.json",
+    "git_blob_sha1": "df46d7fe2b89d4c9aca9f5aa2b8ad3d5a8ce8e1c",
+    "bytes": 27379
+  },
+  {
+    "original": "data/satin-panties/satin-panties-hard.json",
+    "arquivo": "Assets/data/data/satin-panties/satin-panties-hard.json",
+    "git_blob_sha1": "928b7b0fbc2c1688e2a1e75afdf90eb2de12af4c",
+    "bytes": 36327
+  },
+  {
+    "original": "data/satin-panties/satin-panties.json",
+    "arquivo": "Assets/data/data/satin-panties/satin-panties.json",
+    "git_blob_sha1": "c5b936d0b80849be9c44e62449262c5b70428ab8",
+    "bytes": 31463
+  },
+  {
+    "original": "data/senpai/senpai-easy.json",
+    "arquivo": "Assets/data/data/senpai/senpai-easy.json",
+    "git_blob_sha1": "eea9e8b52e011dab2ce0097f94aca7b1d372ac1e",
+    "bytes": 30618
+  },
+  {
+    "original": "data/senpai/senpai-hard.json",
+    "arquivo": "Assets/data/data/senpai/senpai-hard.json",
+    "git_blob_sha1": "152d6e55afa39fbd1b7d48ca609ae39abdd83ae5",
+    "bytes": 34573
+  },
+  {
+    "original": "data/senpai/senpai.json",
+    "arquivo": "Assets/data/data/senpai/senpai.json",
+    "git_blob_sha1": "2292145215ee505409783a01f84604b1b720683a",
+    "bytes": 32889
+  },
+  {
+    "original": "data/senpai/senpaiDialogue.txt",
+    "arquivo": "Assets/data/data/senpai/senpaiDialogue.txt",
+    "git_blob_sha1": "af03e3798b0e8f422e9255b074e2eb2feb554742",
+    "bytes": 162
+  },
+  {
+    "original": "data/smash/smash.json",
+    "arquivo": "Assets/data/data/smash/smash.json",
+    "git_blob_sha1": "76c3f608980c0e301720f8121cd322caec06956e",
+    "bytes": 102
+  },
+  {
+    "original": "data/south/south-easy.json",
+    "arquivo": "Assets/data/data/south/south-easy.json",
+    "git_blob_sha1": "a1216f3227f32a812e00b0d5159f3972829ce97d",
+    "bytes": 20031
+  },
+  {
+    "original": "data/south/south-hard.json",
+    "arquivo": "Assets/data/data/south/south-hard.json",
+    "git_blob_sha1": "5f78760bb3c4071082f5534852c84dd62ddd6e1a",
+    "bytes": 22927
+  },
+  {
+    "original": "data/south/south.json",
+    "arquivo": "Assets/data/data/south/south.json",
+    "git_blob_sha1": "2b4b02f09e0efe6de72a83ac619662374dfa0c65",
+    "bytes": 22238
+  },
+  {
+    "original": "data/specialThanks.txt",
+    "arquivo": "Assets/data/data/specialThanks.txt",
+    "git_blob_sha1": "bbef17bb1de9b5d25bca65e9187de51b542e936d",
+    "bytes": 300
+  },
+  {
+    "original": "data/spookeez/spookeez-easy.json",
+    "arquivo": "Assets/data/data/spookeez/spookeez-easy.json",
+    "git_blob_sha1": "29aa7e20cc72b3e50eaf1c377076048bf434ad2d",
+    "bytes": 19092
+  },
+  {
+    "original": "data/spookeez/spookeez-hard.json",
+    "arquivo": "Assets/data/data/spookeez/spookeez-hard.json",
+    "git_blob_sha1": "b5cfc81b6aa05ea6a32a05da3f5ad822060a6f2e",
+    "bytes": 21777
+  },
+  {
+    "original": "data/spookeez/spookeez.json",
+    "arquivo": "Assets/data/data/spookeez/spookeez.json",
+    "git_blob_sha1": "ee2a6a9bbea4d8512f9a00b8b0a68b04df3ead4f",
+    "bytes": 20289
+  },
+  {
+    "original": "data/thorns/thorns-easy.json",
+    "arquivo": "Assets/data/data/thorns/thorns-easy.json",
+    "git_blob_sha1": "f17a7db6d7f21fa0269e872cf985553c2a56b5fc",
+    "bytes": 34656
+  },
+  {
+    "original": "data/thorns/thorns-hard.json",
+    "arquivo": "Assets/data/data/thorns/thorns-hard.json",
+    "git_blob_sha1": "c5931435b2ea5bf08d1b6a1e1b4f6c5f7064a784",
+    "bytes": 47868
+  },
+  {
+    "original": "data/thorns/thorns.json",
+    "arquivo": "Assets/data/data/thorns/thorns.json",
+    "git_blob_sha1": "0002b3b9847e623f839debea8a0b29ab3aa4146c",
+    "bytes": 40667
+  },
+  {
+    "original": "data/thorns/thornsDialogue.txt",
+    "arquivo": "Assets/data/data/thorns/thornsDialogue.txt",
+    "git_blob_sha1": "b4302027b22e090d2155204c27a3a401d4375285",
+    "bytes": 305
+  },
+  {
+    "original": "data/tutorial/tutorial-easy.json",
+    "arquivo": "Assets/data/data/tutorial/tutorial-easy.json",
+    "git_blob_sha1": "b5a64ec3aa70670c950d61c3278d4c76a4c966dd",
+    "bytes": 5739
+  },
+  {
+    "original": "data/tutorial/tutorial-hard.json",
+    "arquivo": "Assets/data/data/tutorial/tutorial-hard.json",
+    "git_blob_sha1": "10d4e0c27f342df2138f4635d327edf78f02ae68",
+    "bytes": 6335
+  },
+  {
+    "original": "data/tutorial/tutorial.json",
+    "arquivo": "Assets/data/data/tutorial/tutorial.json",
+    "git_blob_sha1": "b5a64ec3aa70670c950d61c3278d4c76a4c966dd",
+    "bytes": 5739
+  },
+  {
+    "original": "data/winter-horrorland/winter-horrorland-easy.json",
+    "arquivo": "Assets/data/data/winter-horrorland/winter-horrorland-easy.json",
+    "git_blob_sha1": "788bbfa2015b1a1f2c599b1a059cee33a2d74c94",
+    "bytes": 133150
+  },
+  {
+    "original": "data/winter-horrorland/winter-horrorland-hard.json",
+    "arquivo": "Assets/data/data/winter-horrorland/winter-horrorland-hard.json",
+    "git_blob_sha1": "4c68be9a7bdfe61eac4282d8d4ff846dbb125819",
+    "bytes": 171649
+  },
+  {
+    "original": "data/winter-horrorland/winter-horrorland.json",
+    "arquivo": "Assets/data/data/winter-horrorland/winter-horrorland.json",
+    "git_blob_sha1": "df80f4a62069aaf4268aaacf389923d04b31b248",
+    "bytes": 148926
+  },
+  {
+    "original": "fonts/fonts-go-here.txt",
+    "arquivo": "Assets/fonts/fonts-go-here.txt",
+    "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "bytes": 0
+  },
+  {
+    "original": "fonts/pixel.eot",
+    "arquivo": "Assets/fonts/pixel.eot",
+    "git_blob_sha1": "73bf671d7507a439b78d704d91493645e185608c",
+    "bytes": 14902
+  },
+  {
+    "original": "fonts/pixel.otf",
+    "arquivo": "Assets/fonts/pixel.otf",
+    "git_blob_sha1": "91ddd05c0bd350100898c64c01f34c3906bfdfb5",
+    "bytes": 14656
+  },
+  {
+    "original": "fonts/pixel.woff",
+    "arquivo": "Assets/fonts/pixel.woff",
+    "git_blob_sha1": "989524f0e3384bcbd416a5821279b3eb773c8555",
+    "bytes": 7156
+  },
+  {
+    "original": "fonts/vcr.eot",
+    "arquivo": "Assets/fonts/vcr.eot",
+    "git_blob_sha1": "505cc5de0fce542aea5d742423098038e5a71a61",
+    "bytes": 76066
+  },
+  {
+    "original": "fonts/vcr.svg",
+    "arquivo": "Assets/fonts/vcr.svg",
+    "git_blob_sha1": "f3a8c462b6c94f115d11ba7815624553167189f1",
+    "bytes": 40216
+  },
+  {
+    "original": "fonts/vcr.ttf",
+    "arquivo": "Assets/fonts/vcr.ttf",
+    "git_blob_sha1": "dcca687a434d5c7b6a3027e65e0b7d8728b25c71",
+    "bytes": 75864
+  },
+  {
+    "original": "fonts/vcr.woff",
+    "arquivo": "Assets/fonts/vcr.woff",
+    "git_blob_sha1": "c58f14f6431ba14b9c3407d34d257bddaa5a699a",
+    "bytes": 25288
+  },
+  {
+    "original": "images/FNF_main_menu_assets.png",
+    "arquivo": "Assets/menu/original/FNF_main_menu_assets.png",
+    "git_blob_sha1": "4399ed2dd0c30784299ec508dd595c4d4dc9faa4",
+    "bytes": 281298
+  },
+  {
+    "original": "images/FNF_main_menu_assets.xml",
+    "arquivo": "Assets/menu/original/FNF_main_menu_assets.xml",
+    "git_blob_sha1": "01d1a5eb4859e41a09b74ad405046d16d5e13390",
+    "bytes": 4755
+  },
+  {
+    "original": "images/alphabet.png",
+    "arquivo": "Assets/menu/original/alphabet.png",
+    "git_blob_sha1": "7c1bddaaad5b312ab4af6905ac5c5c3ae84bf153",
+    "bytes": 139836
+  },
+  {
+    "original": "images/alphabet.xml",
+    "arquivo": "Assets/menu/original/alphabet.xml",
+    "git_blob_sha1": "a473eedca79f0ecc0906223171308f24ef580ac8",
+    "bytes": 39069
+  },
+  {
+    "original": "images/campaign_menu_UI_assets.png",
+    "arquivo": "Assets/menu/original/campaign_menu_UI_assets.png",
+    "git_blob_sha1": "87022a9e79c4ef11ccd214d367bec78b6882e547",
+    "bytes": 27171
+  },
+  {
+    "original": "images/campaign_menu_UI_assets.xml",
+    "arquivo": "Assets/menu/original/campaign_menu_UI_assets.xml",
+    "git_blob_sha1": "f35ead1dcbde602135d7d2c0486f82205d10ae13",
+    "bytes": 1893
+  },
+  {
+    "original": "images/gfDanceTitle.png",
+    "arquivo": "Assets/menu/original/gfDanceTitle.png",
+    "git_blob_sha1": "05602d31d71b2a3db8b8d0d4df9d659c11fe946a",
+    "bytes": 1221436
+  },
+  {
+    "original": "images/gfDanceTitle.xml",
+    "arquivo": "Assets/menu/original/gfDanceTitle.xml",
+    "git_blob_sha1": "0166d1c866bd4fc2fb6fa398a033fb130e74de87",
+    "bytes": 4259
+  },
+  {
+    "original": "images/iconGrid.png",
+    "arquivo": "Assets/menu/original/iconGrid.png",
+    "git_blob_sha1": "9d3b1c059439451d15eb1016cad988061599c401",
+    "bytes": 147419
+  },
+  {
+    "original": "images/logo.png",
+    "arquivo": "Assets/menu/original/logo.png",
+    "git_blob_sha1": "3c59d1400d5a5bd51f2901938a92445b12d80b5f",
+    "bytes": 86924
+  },
+  {
+    "original": "images/logoBumpin.png",
+    "arquivo": "Assets/menu/original/logoBumpin.png",
+    "git_blob_sha1": "e0f86c7d46afe1b36259a9c997cdb999565ada54",
+    "bytes": 592724
+  },
+  {
+    "original": "images/logoBumpin.xml",
+    "arquivo": "Assets/menu/original/logoBumpin.xml",
+    "git_blob_sha1": "2a6009abbecf0dabdbdb76712d4424ba3fafc069",
+    "bytes": 2177
+  },
+  {
+    "original": "images/menuBG.png",
+    "arquivo": "Assets/menu/original/menuBG.png",
+    "git_blob_sha1": "6586348a2151a862ef46534003fd60d48f4b5fc7",
+    "bytes": 620342
+  },
+  {
+    "original": "images/menuBGBlue.png",
+    "arquivo": "Assets/menu/original/menuBGBlue.png",
+    "git_blob_sha1": "17df463d3eea5ccadca8afb6f6a7c558bfceb84c",
+    "bytes": 614586
+  },
+  {
+    "original": "images/menuBGMagenta.png",
+    "arquivo": "Assets/menu/original/menuBGMagenta.png",
+    "git_blob_sha1": "a3fb56a2214dbff5dd3b35129ba13c5abe843cee",
+    "bytes": 553468
+  },
+  {
+    "original": "images/menuDesat.png",
+    "arquivo": "Assets/menu/original/menuDesat.png",
+    "git_blob_sha1": "5d3feae66d67114fb734f4f90f27009d3dedb526",
+    "bytes": 357911
+  },
+  {
+    "original": "images/menucharacter/campaign_menu_UI_characters.png",
+    "arquivo": "Assets/characters/menu/campaign_menu_UI_characters.png",
+    "git_blob_sha1": "651010c62a4944d972ec0f95398bd8627e52cb0e",
+    "bytes": 914089
+  },
+  {
+    "original": "images/menucharacter/campaign_menu_UI_characters.xml",
+    "arquivo": "Assets/characters/menu/campaign_menu_UI_characters.xml",
+    "git_blob_sha1": "15894168367231a7093f757c2b432a10f924d73a",
+    "bytes": 10180
+  },
+  {
+    "original": "images/menucharacter/dad.png",
+    "arquivo": "Assets/characters/menu/dad.png",
+    "git_blob_sha1": "0918c68b3782d5704090215034ebcad36da19db8",
+    "bytes": 176609
+  },
+  {
+    "original": "images/menucharacter/dad.xml",
+    "arquivo": "Assets/characters/menu/dad.xml",
+    "git_blob_sha1": "ce4a4351599cde9c4944a0afc6dd9b8f65c0869d",
+    "bytes": 2304
+  },
+  {
+    "original": "images/menucharacter/mom.png",
+    "arquivo": "Assets/characters/menu/mom.png",
+    "git_blob_sha1": "bfd9b80ef0407807a76b2be43f3ae3f39435ce73",
+    "bytes": 263524
+  },
+  {
+    "original": "images/menucharacter/mom.xml",
+    "arquivo": "Assets/characters/menu/mom.xml",
+    "git_blob_sha1": "9d0920da85fd3320743c2851ee2a4776e7670eaa",
+    "bytes": 2228
+  },
+  {
+    "original": "images/menucharacter/parents-christmas.png",
+    "arquivo": "Assets/characters/menu/parents-christmas.png",
+    "git_blob_sha1": "142790479aa51ed120923eb360adecdaad0fdd94",
+    "bytes": 480315
+  },
+  {
+    "original": "images/menucharacter/parents-christmas.xml",
+    "arquivo": "Assets/characters/menu/parents-christmas.xml",
+    "git_blob_sha1": "c8947a5c2afc7ff270b500da2f90a11121f7e0f0",
+    "bytes": 2444
+  },
+  {
+    "original": "images/menucharacter/pico.png",
+    "arquivo": "Assets/characters/menu/pico.png",
+    "git_blob_sha1": "6efe146d8f5e20b48fc61d88eab7bf6208d4b595",
+    "bytes": 194948
+  },
+  {
+    "original": "images/menucharacter/pico.xml",
+    "arquivo": "Assets/characters/menu/pico.xml",
+    "git_blob_sha1": "303b6a5d187c8ed7bac3aa94c6c16f81e8a6fe49",
+    "bytes": 2166
+  },
+  {
+    "original": "images/menucharacter/senpai.png",
+    "arquivo": "Assets/characters/menu/senpai.png",
+    "git_blob_sha1": "f610284ffedcff497d772052c7fbf1682f1b60b4",
+    "bytes": 50147
+  },
+  {
+    "original": "images/menucharacter/senpai.xml",
+    "arquivo": "Assets/characters/menu/senpai.xml",
+    "git_blob_sha1": "38d46f9e0faa2174cde4e8ebb115c65751a350bb",
+    "bytes": 1461
+  },
+  {
+    "original": "images/menucharacter/spooky.png",
+    "arquivo": "Assets/characters/menu/spooky.png",
+    "git_blob_sha1": "07c5bb1edb64a4ac3573ba8c0012af829b9a3632",
+    "bytes": 160709
+  },
+  {
+    "original": "images/menucharacter/spooky.xml",
+    "arquivo": "Assets/characters/menu/spooky.xml",
+    "git_blob_sha1": "176c1abe94e24cb1fdea7ec7e5f426309d3038fa",
+    "bytes": 2703
+  },
+  {
+    "original": "images/newgrounds_logo.png",
+    "arquivo": "Assets/menu/original/newgrounds_logo.png",
+    "git_blob_sha1": "abfb3524c8701f085e9c9d33a201eaba287ef405",
+    "bytes": 57747
+  },
+  {
+    "original": "images/num0.png",
+    "arquivo": "Assets/menu/original/num0.png",
+    "git_blob_sha1": "437d317bc383e60cf75eb47a2572c5f9e6548fd3",
+    "bytes": 3738
+  },
+  {
+    "original": "images/num1.png",
+    "arquivo": "Assets/menu/original/num1.png",
+    "git_blob_sha1": "5f10722755945abe29da547141307e3cc2a7756b",
+    "bytes": 3390
+  },
+  {
+    "original": "images/num2.png",
+    "arquivo": "Assets/menu/original/num2.png",
+    "git_blob_sha1": "4aad68c7f6e88d58a22fa7b442d2cc454e699ae5",
+    "bytes": 3990
+  },
+  {
+    "original": "images/num3.png",
+    "arquivo": "Assets/menu/original/num3.png",
+    "git_blob_sha1": "7006a076e82717db705a6f192b11c6548e39f641",
+    "bytes": 4022
+  },
+  {
+    "original": "images/num4.png",
+    "arquivo": "Assets/menu/original/num4.png",
+    "git_blob_sha1": "26bdd9f99dfcf4be204486f1705b9abdc07b5b9a",
+    "bytes": 3989
+  },
+  {
+    "original": "images/num5.png",
+    "arquivo": "Assets/menu/original/num5.png",
+    "git_blob_sha1": "7c3ee0270d19613f363db53efca8cc77d15194ab",
+    "bytes": 4113
+  },
+  {
+    "original": "images/num6.png",
+    "arquivo": "Assets/menu/original/num6.png",
+    "git_blob_sha1": "57a811bdf09771bed51a5dc8c1d523f14b38e5b7",
+    "bytes": 4181
+  },
+  {
+    "original": "images/num7.png",
+    "arquivo": "Assets/menu/original/num7.png",
+    "git_blob_sha1": "c4f55d455a02dfbdef27438b40207afba6753ff4",
+    "bytes": 3692
+  },
+  {
+    "original": "images/num8.png",
+    "arquivo": "Assets/menu/original/num8.png",
+    "git_blob_sha1": "6df44745b0a17418f9393a0a6c1cbbf5e8ad152f",
+    "bytes": 3914
+  },
+  {
+    "original": "images/num9.png",
+    "arquivo": "Assets/menu/original/num9.png",
+    "git_blob_sha1": "5f7abaa04461f9ce42924e2a5ef1dcb59e58fc09",
+    "bytes": 3687
+  },
+  {
+    "original": "images/storymenu/week0.png",
+    "arquivo": "Assets/menu/original/storymenu/week0.png",
+    "git_blob_sha1": "4958689e363c94264f2b62d6b717035ecd2d36bd",
+    "bytes": 7056
+  },
+  {
+    "original": "images/storymenu/week1.png",
+    "arquivo": "Assets/menu/original/storymenu/week1.png",
+    "git_blob_sha1": "311bece061622d937cb703da36001f5de0db811c",
+    "bytes": 6261
+  },
+  {
+    "original": "images/storymenu/week2.png",
+    "arquivo": "Assets/menu/original/storymenu/week2.png",
+    "git_blob_sha1": "394c881960ee1d76ed054e67e042da67dd1f2c6f",
+    "bytes": 6517
+  },
+  {
+    "original": "images/storymenu/week3.png",
+    "arquivo": "Assets/menu/original/storymenu/week3.png",
+    "git_blob_sha1": "c259746e9c214a85e41a1514606c97a3aa06d64e",
+    "bytes": 7148
+  },
+  {
+    "original": "images/storymenu/week4.png",
+    "arquivo": "Assets/menu/original/storymenu/week4.png",
+    "git_blob_sha1": "2fa5c843a520269ff7685f388031fb33e99593e8",
+    "bytes": 6262
+  },
+  {
+    "original": "images/storymenu/week5.png",
+    "arquivo": "Assets/menu/original/storymenu/week5.png",
+    "git_blob_sha1": "ee4d1b9abbf32123e889b2c9ce6b19055ee445b7",
+    "bytes": 6440
+  },
+  {
+    "original": "images/storymenu/week6.png",
+    "arquivo": "Assets/menu/original/storymenu/week6.png",
+    "git_blob_sha1": "8a45fb52e0fc17b780ba8438b43817c552f05970",
+    "bytes": 6998
+  },
+  {
+    "original": "images/titleEnter.png",
+    "arquivo": "Assets/menu/original/titleEnter.png",
+    "git_blob_sha1": "a81270b3c145c35f3cc8ca57c0b22750c8c79d4b",
+    "bytes": 1449202
+  },
+  {
+    "original": "images/titleEnter.xml",
+    "arquivo": "Assets/menu/original/titleEnter.xml",
+    "git_blob_sha1": "129fa49e2c6a3e82ae61deb927b05709878eb7b8",
+    "bytes": 4875
+  },
+  {
+    "original": "images/virtual-input.png",
+    "arquivo": "Assets/menu/original/virtual-input.png",
+    "git_blob_sha1": "fd97c47a215315ec59a4c0c154b08afecd801b18",
+    "bytes": 2476913
+  },
+  {
+    "original": "images/virtual-input.txt",
+    "arquivo": "Assets/menu/original/virtual-input.txt",
+    "git_blob_sha1": "cf6b2be397d8acb2ec11f0acb4aa515a08b9746e",
+    "bytes": 224
+  },
+  {
+    "original": "important.jpg",
+    "arquivo": "Assets/other/important.jpg",
+    "git_blob_sha1": "efa9e016fcf675f487c054422840f1c967895495",
+    "bytes": 122829
+  },
+  {
+    "original": "music/freakyMenu.mp3",
+    "arquivo": "Assets/music/music/freakyMenu.mp3",
+    "git_blob_sha1": "8132bfeff8cca2c438381dfa499a83a102b6746d",
+    "bytes": 2309657
+  },
+  {
+    "original": "preload/data/characterList.txt",
+    "arquivo": "Assets/data/preload/data/characterList.txt",
+    "git_blob_sha1": "dca94b8e8ed4fe0f8bf431a89391fd5120bdd75e",
+    "bytes": 146
+  },
+  {
+    "original": "preload/data/controls.txt",
+    "arquivo": "Assets/data/preload/data/controls.txt",
+    "git_blob_sha1": "7db8a8a86b56631890320c9a16152715c8ef7dbc",
+    "bytes": 324
+  },
+  {
+    "original": "preload/data/data-goes-here.txt",
+    "arquivo": "Assets/data/preload/data/data-goes-here.txt",
+    "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "bytes": 0
+  },
+  {
+    "original": "preload/data/freeplaySonglist.txt",
+    "arquivo": "Assets/data/preload/data/freeplaySonglist.txt",
+    "git_blob_sha1": "1b5bac2cdf41c6bcfca189dbdc761da218839583",
+    "bytes": 8
+  },
+  {
+    "original": "preload/data/introText.txt",
+    "arquivo": "Assets/data/preload/data/introText.txt",
+    "git_blob_sha1": "8e2a6ba8957b6dcdbc5d095acd0a4b95e9a5fe61",
+    "bytes": 1260
+  },
+  {
+    "original": "preload/data/roses/rosesDialogue.txt",
+    "arquivo": "Assets/data/preload/data/roses/rosesDialogue.txt",
+    "git_blob_sha1": "63a60f81b441ba738a1d402538699e8a88e79638",
+    "bytes": 153
+  },
+  {
+    "original": "preload/data/senpai/senpaiDialogue.txt",
+    "arquivo": "Assets/data/preload/data/senpai/senpaiDialogue.txt",
+    "git_blob_sha1": "af03e3798b0e8f422e9255b074e2eb2feb554742",
+    "bytes": 162
+  },
+  {
+    "original": "preload/data/specialThanks.txt",
+    "arquivo": "Assets/data/preload/data/specialThanks.txt",
+    "git_blob_sha1": "bbef17bb1de9b5d25bca65e9187de51b542e936d",
+    "bytes": 300
+  },
+  {
+    "original": "preload/data/thorns/thornsDialogue.txt",
+    "arquivo": "Assets/data/preload/data/thorns/thornsDialogue.txt",
+    "git_blob_sha1": "b4302027b22e090d2155204c27a3a401d4375285",
+    "bytes": 305
+  },
+  {
+    "original": "preload/images/virtual-input.txt",
+    "arquivo": "Assets/other/preload/images/virtual-input.txt",
+    "git_blob_sha1": "cf6b2be397d8acb2ec11f0acb4aa515a08b9746e",
+    "bytes": 224
+  },
+  {
+    "original": "shared/images/BOYFRIEND.png",
+    "arquivo": "Assets/characters/shared/images/BOYFRIEND.png",
+    "git_blob_sha1": "b16793593d13bb44bfe12b581b0c01797a6ef6b3",
+    "bytes": 3523654
+  },
+  {
+    "original": "shared/images/BOYFRIEND.xml",
+    "arquivo": "Assets/characters/shared/images/BOYFRIEND.xml",
+    "git_blob_sha1": "4c106610a4f92cbda2a0c94120c6518a88a56815",
+    "bytes": 55938
+  },
+  {
+    "original": "shared/images/DADDY_DEAREST.png",
+    "arquivo": "Assets/characters/shared/images/DADDY_DEAREST.png",
+    "git_blob_sha1": "6acb600550238bd5aa5cccce3eb776413bc97648",
+    "bytes": 1106359
+  },
+  {
+    "original": "shared/images/DADDY_DEAREST.xml",
+    "arquivo": "Assets/characters/shared/images/DADDY_DEAREST.xml",
+    "git_blob_sha1": "eaa7594a6a2d941deb0732f52d9c6765d51dbb67",
+    "bytes": 6531
+  },
+  {
+    "original": "shared/images/GF_assets.png",
+    "arquivo": "Assets/characters/shared/images/GF_assets.png",
+    "git_blob_sha1": "2d1481a8a1c351ccbb8472a4386c84d49ae7afc2",
+    "bytes": 5966971
+  },
+  {
+    "original": "shared/images/GF_assets.xml",
+    "arquivo": "Assets/characters/shared/images/GF_assets.xml",
+    "git_blob_sha1": "bec3d85e76a5482dfc7fdb18f76fe0b14280e82e",
+    "bytes": 30950
+  },
+  {
+    "original": "shared/images/GF_assets_lite.png",
+    "arquivo": "Assets/characters/shared/images/GF_assets_lite.png",
+    "git_blob_sha1": "5d2e0c69f3b06689c51d0af92f70f95322f746b0",
+    "bytes": 1668982
+  },
+  {
+    "original": "shared/images/GF_assets_lite.xml",
+    "arquivo": "Assets/characters/shared/images/GF_assets_lite.xml",
+    "git_blob_sha1": "b442f8b48b5c246a1eb00f8c76ab0ed619b4117a",
+    "bytes": 13435
+  },
+  {
+    "original": "shared/images/NOTE_assets.png",
+    "arquivo": "Assets/images/shared/images/NOTE_assets.png",
+    "git_blob_sha1": "7d5063611882c648d559fd9449dd8bd1972f0096",
+    "bytes": 716622
+  },
+  {
+    "original": "shared/images/NOTE_assets.xml",
+    "arquivo": "Assets/images/shared/images/NOTE_assets.xml",
+    "git_blob_sha1": "82a997a128b70cb46c9da375290e0e6336b0bfe9",
+    "bytes": 4970
+  },
+  {
+    "original": "shared/images/backspace.png",
+    "arquivo": "Assets/images/shared/images/backspace.png",
+    "git_blob_sha1": "79a61215a648b764bc0dbc3d8dcd5e4cea7120c2",
+    "bytes": 43348
+  },
+  {
+    "original": "shared/images/backspace.xml",
+    "arquivo": "Assets/images/shared/images/backspace.xml",
+    "git_blob_sha1": "3aba68ba03c86a31982d9e5b3a55bac2d463c7b1",
+    "bytes": 747
+  },
+  {
+    "original": "shared/images/bad.png",
+    "arquivo": "Assets/images/shared/images/bad.png",
+    "git_blob_sha1": "7910ca698edb3aee321681378158f0fc99c7a996",
+    "bytes": 11727
+  },
+  {
+    "original": "shared/images/combo.png",
+    "arquivo": "Assets/images/shared/images/combo.png",
+    "git_blob_sha1": "6a2a19288dc772222fa7db01a0f16dc9d0309a02",
+    "bytes": 14255
+  },
+  {
+    "original": "shared/images/gf/GF_ass_sets_landing.png",
+    "arquivo": "Assets/characters/shared/images/gf/GF_ass_sets_landing.png",
+    "git_blob_sha1": "9960b03987e9d05796a8c16f9d456395c40e3848",
+    "bytes": 1275297
+  },
+  {
+    "original": "shared/images/gf/GF_ass_sets_landing.xml",
+    "arquivo": "Assets/characters/shared/images/gf/GF_ass_sets_landing.xml",
+    "git_blob_sha1": "ff8fba1831e9d47b5a9032b6cac4edae0206475b",
+    "bytes": 4891
+  },
+  {
+    "original": "shared/images/gf/GF_assets.png",
+    "arquivo": "Assets/characters/shared/images/gf/GF_assets.png",
+    "git_blob_sha1": "35a9f6aa16456d17765771caa808c334bafcdc2c",
+    "bytes": 1674438
+  },
+  {
+    "original": "shared/images/gf/GF_assets.xml",
+    "arquivo": "Assets/characters/shared/images/gf/GF_assets.xml",
+    "git_blob_sha1": "b084781252c2b038044da9a3ab3b45620550082f",
+    "bytes": 13430
+  },
+  {
+    "original": "shared/images/gf/GF_assets_blowing.png",
+    "arquivo": "Assets/characters/shared/images/gf/GF_assets_blowing.png",
+    "git_blob_sha1": "11216819d97faa1150f20cbccca622830d9a7719",
+    "bytes": 1858155
+  },
+  {
+    "original": "shared/images/gf/GF_assets_blowing.xml",
+    "arquivo": "Assets/characters/shared/images/gf/GF_assets_blowing.xml",
+    "git_blob_sha1": "dc6bcca56e21e8b666d09ad1c751667919efaec0",
+    "bytes": 4923
+  },
+  {
+    "original": "shared/images/gf/GF_assets_tutorial.png",
+    "arquivo": "Assets/characters/shared/images/gf/GF_assets_tutorial.png",
+    "git_blob_sha1": "76bad1378f1594db62cdd6cbbc34e02eeef57ca5",
+    "bytes": 1577529
+  },
+  {
+    "original": "shared/images/gf/GF_assets_tutorial.xml",
+    "arquivo": "Assets/characters/shared/images/gf/GF_assets_tutorial.xml",
+    "git_blob_sha1": "300800913f9d6786ca74e219278151efe9f4ca0e",
+    "bytes": 7874
+  },
+  {
+    "original": "shared/images/gf/GF_assets_week2.png",
+    "arquivo": "Assets/characters/shared/images/gf/GF_assets_week2.png",
+    "git_blob_sha1": "b1970b6d6cf4fb80189f1b59677359d5df90349d",
+    "bytes": 310257
+  },
+  {
+    "original": "shared/images/gf/GF_assets_week2.xml",
+    "arquivo": "Assets/characters/shared/images/gf/GF_assets_week2.xml",
+    "git_blob_sha1": "84eb2c523e12e6050c5efc6ddfa260b2abd748e3",
+    "bytes": 570
+  },
+  {
+    "original": "shared/images/go.png",
+    "arquivo": "Assets/images/shared/images/go.png",
+    "git_blob_sha1": "5746b8d2e60d6a7ef824650aeb203fc5011cfc82",
+    "bytes": 12296
+  },
+  {
+    "original": "shared/images/good.png",
+    "arquivo": "Assets/images/shared/images/good.png",
+    "git_blob_sha1": "9267eacb94096d846a71becdeb645daec97cefed",
+    "bytes": 11923
+  },
+  {
+    "original": "shared/images/grafix.png",
+    "arquivo": "Assets/images/shared/images/grafix.png",
+    "git_blob_sha1": "5250be0903b87a544c572ed2b4181314236185ac",
+    "bytes": 139101
+  },
+  {
+    "original": "shared/images/healthBar.png",
+    "arquivo": "Assets/images/shared/images/healthBar.png",
+    "git_blob_sha1": "ef0c3494fde6ecae5cd07fc3947b91fd604d3eeb",
+    "bytes": 307
+  },
+  {
+    "original": "shared/images/hitbox/hitbox.png",
+    "arquivo": "Assets/images/shared/images/hitbox/hitbox.png",
+    "git_blob_sha1": "79d0b2278c3369d93110cad1f31b08d2321834c8",
+    "bytes": 146369
+  },
+  {
+    "original": "shared/images/hitbox/hitbox.xml",
+    "arquivo": "Assets/images/shared/images/hitbox/hitbox.xml",
+    "git_blob_sha1": "183916bfb59e57c51c51d17213c6b245d42056e5",
+    "bytes": 581
+  },
+  {
+    "original": "shared/images/hitbox/hitbox_hint.png",
+    "arquivo": "Assets/images/shared/images/hitbox/hitbox_hint.png",
+    "git_blob_sha1": "196c5c86c9734ea29f0c74291cedc4ada5a90cb1",
+    "bytes": 5372
+  },
+  {
+    "original": "shared/images/hitbox/hitbox_hint_old.png",
+    "arquivo": "Assets/images/shared/images/hitbox/hitbox_hint_old.png",
+    "git_blob_sha1": "98b2cd8a43968bea05c2df69771b81fa0322eab0",
+    "bytes": 3706
+  },
+  {
+    "original": "shared/images/images-go-here.txt",
+    "arquivo": "Assets/images/shared/images/images-go-here.txt",
+    "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "bytes": 0
+  },
+  {
+    "original": "shared/images/key_shift.png",
+    "arquivo": "Assets/images/shared/images/key_shift.png",
+    "git_blob_sha1": "bea725fbf2fb8ec4a2bc89232360ecbc166f1cd4",
+    "bytes": 1188
+  },
+  {
+    "original": "shared/images/key_space.png",
+    "arquivo": "Assets/images/shared/images/key_space.png",
+    "git_blob_sha1": "3aa0a5ed0dbdc77b04e5b9783ab1ba2317705dd6",
+    "bytes": 1948
+  },
+  {
+    "original": "shared/images/lol.png",
+    "arquivo": "Assets/images/shared/images/lol.png",
+    "git_blob_sha1": "fe978b93a957aac3769721195a4460d48027bfc3",
+    "bytes": 6701
+  },
+  {
+    "original": "shared/images/lose.png",
+    "arquivo": "Assets/images/shared/images/lose.png",
+    "git_blob_sha1": "0585af5cdb50d31e43777f046d1e30ae85895c74",
+    "bytes": 236363
+  },
+  {
+    "original": "shared/images/lose.xml",
+    "arquivo": "Assets/images/shared/images/lose.xml",
+    "git_blob_sha1": "328becc4f434c73bf2371cc5f5089e7cd116df1f",
+    "bytes": 4131
+  },
+  {
+    "original": "shared/images/pauseAlt/bfLol.png",
+    "arquivo": "Assets/characters/shared/images/pauseAlt/bfLol.png",
+    "git_blob_sha1": "b24fef3485cede911456214c39a1f414b5e3736c",
+    "bytes": 36765
+  },
+  {
+    "original": "shared/images/pauseAlt/bfLol.xml",
+    "arquivo": "Assets/characters/shared/images/pauseAlt/bfLol.xml",
+    "git_blob_sha1": "14a7f19f2e34dfd91f27fe84d87ff481d379212e",
+    "bytes": 3106
+  },
+  {
+    "original": "shared/images/pauseAlt/pauseBG.png",
+    "arquivo": "Assets/images/shared/images/pauseAlt/pauseBG.png",
+    "git_blob_sha1": "ba11b9f04dcf12a84fa40b103c284b5c83a4f781",
+    "bytes": 96791
+  },
+  {
+    "original": "shared/images/pauseAlt/pauseUI.png",
+    "arquivo": "Assets/images/shared/images/pauseAlt/pauseUI.png",
+    "git_blob_sha1": "e9f8dd7d7c0f46ea03fa1cc0ca26b26ae0495a77",
+    "bytes": 40939
+  },
+  {
+    "original": "shared/images/pauseAlt/pauseUI.xml",
+    "arquivo": "Assets/images/shared/images/pauseAlt/pauseUI.xml",
+    "git_blob_sha1": "a71de7cef3f06cf83071af280e0a862b6e147074",
+    "bytes": 560
+  },
+  {
+    "original": "shared/images/ready.png",
+    "arquivo": "Assets/images/shared/images/ready.png",
+    "git_blob_sha1": "20f0dff71bc772df825b1ca85a00bbe7dda5284e",
+    "bytes": 28966
+  },
+  {
+    "original": "shared/images/restart.png",
+    "arquivo": "Assets/images/shared/images/restart.png",
+    "git_blob_sha1": "778d8eece1520873afe3e20211514de1e77f6b7c",
+    "bytes": 41117
+  },
+  {
+    "original": "shared/images/screencapTierImage.png",
+    "arquivo": "Assets/images/shared/images/screencapTierImage.png",
+    "git_blob_sha1": "b17c17316f9ea21c10ec40a2bc8ed4978adcb585",
+    "bytes": 109151
+  },
+  {
+    "original": "shared/images/set.png",
+    "arquivo": "Assets/images/shared/images/set.png",
+    "git_blob_sha1": "b6052f71eab6b256209ddba614fdc1349869eea7",
+    "bytes": 25471
+  },
+  {
+    "original": "shared/images/shit.png",
+    "arquivo": "Assets/images/shared/images/shit.png",
+    "git_blob_sha1": "0c4d557695f55c8325b5cd2f4a09bca88a1714d7",
+    "bytes": 15319
+  },
+  {
+    "original": "shared/images/sick.png",
+    "arquivo": "Assets/images/shared/images/sick.png",
+    "git_blob_sha1": "bba9b1f01d80ef9a041e442bc7548c4de2ef1df7",
+    "bytes": 19249
+  },
+  {
+    "original": "shared/images/speech_bubble_talking.png",
+    "arquivo": "Assets/images/shared/images/speech_bubble_talking.png",
+    "git_blob_sha1": "b10d26bced9d5c03b262f43b0dadfea35b171f5e",
+    "bytes": 201150
+  },
+  {
+    "original": "shared/images/speech_bubble_talking.xml",
+    "arquivo": "Assets/images/shared/images/speech_bubble_talking.xml",
+    "git_blob_sha1": "367e31a459e94164d4a3615b0a3997dc1194e93c",
+    "bytes": 4745
+  },
+  {
+    "original": "shared/images/stage_light.png",
+    "arquivo": "Assets/images/shared/images/stage_light.png",
+    "git_blob_sha1": "5485669895ddcf5a158ffafa7ff6687d03bf8868",
+    "bytes": 12177
+  },
+  {
+    "original": "shared/images/stageback.png",
+    "arquivo": "Assets/images/shared/images/stageback.png",
+    "git_blob_sha1": "2451e4d71a42e5464e593135cce34b1ce7fd9632",
+    "bytes": 36925
+  },
+  {
+    "original": "shared/images/stagecurtains.png",
+    "arquivo": "Assets/images/shared/images/stagecurtains.png",
+    "git_blob_sha1": "1530553833d80eca2f44f86b8bfeaf117e0e6fa9",
+    "bytes": 154716
+  },
+  {
+    "original": "shared/images/stagefront.png",
+    "arquivo": "Assets/images/shared/images/stagefront.png",
+    "git_blob_sha1": "a1149e3f8e178ff00ac78769d62b9fabc5748f4c",
+    "bytes": 143142
+  },
+  {
+    "original": "shared/images/week54prototype.png",
+    "arquivo": "Assets/images/shared/images/week54prototype.png",
+    "git_blob_sha1": "dc34f3293771221ee653c93f4e089b2deb93dff4",
+    "bytes": 199012
+  },
+  {
+    "original": "shared/images/when imposter is YOU",
+    "arquivo": "Assets/images/shared/images/when imposter is YOU",
+    "git_blob_sha1": "af19e31d64e78dd916832dedba317d3c517bbfad",
+    "bytes": 19
+  },
+  {
+    "original": "shared/images/zzzzzzzz.png",
+    "arquivo": "Assets/images/shared/images/zzzzzzzz.png",
+    "git_blob_sha1": "1659df1a42a5bc90c8cfffd045716f9ae66d35c9",
+    "bytes": 239054
+  },
+  {
+    "original": "shared/music/breakfast.mp3",
+    "arquivo": "Assets/music/shared/music/breakfast.mp3",
+    "git_blob_sha1": "abefad59d6e66ac5fe9146697a0f789e0bbecc2d",
+    "bytes": 2400129
+  },
+  {
+    "original": "shared/music/gameOver.mp3",
+    "arquivo": "Assets/music/shared/music/gameOver.mp3",
+    "git_blob_sha1": "e8f76e09dbffe052482ee1d427603d8a3fc28bca",
+    "bytes": 1535999
+  },
+  {
+    "original": "shared/music/gameOverEnd.mp3",
+    "arquivo": "Assets/music/shared/music/gameOverEnd.mp3",
+    "git_blob_sha1": "684181bed0da05b64f11d38b56deabb784100fef",
+    "bytes": 288391
+  },
+  {
+    "original": "shared/sounds/ANGRY.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/ANGRY.mp3",
+    "git_blob_sha1": "d836fedd27286ba517ca30fc67fa93361bc936d4",
+    "bytes": 2418
+  },
+  {
+    "original": "shared/sounds/ANGRY_TEXT_BOX.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/ANGRY_TEXT_BOX.mp3",
+    "git_blob_sha1": "8992eeb95e128db7ff8a35e10494f8958839d906",
+    "bytes": 43182
+  },
+  {
+    "original": "shared/sounds/GF_1.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/GF_1.mp3",
+    "git_blob_sha1": "50e4a3051e0a6c5dd6548bfc0db37bc715c118cd",
+    "bytes": 34480
+  },
+  {
+    "original": "shared/sounds/GF_2.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/GF_2.mp3",
+    "git_blob_sha1": "d3e11e4ac0b33a1ebc3a6c08d17e87e3ef38fe7c",
+    "bytes": 34480
+  },
+  {
+    "original": "shared/sounds/GF_3.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/GF_3.mp3",
+    "git_blob_sha1": "cdbcf4dc0be692e4618eeab4c097bfe01e116e81",
+    "bytes": 34480
+  },
+  {
+    "original": "shared/sounds/GF_4.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/GF_4.mp3",
+    "git_blob_sha1": "63c0c07f828ab07e6bc63107be7bd1c306494dbd",
+    "bytes": 34480
+  },
+  {
+    "original": "shared/sounds/Lights_Shut_off.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/Lights_Shut_off.mp3",
+    "git_blob_sha1": "1f9a21ff393911af02af470789a1529d974dab9c",
+    "bytes": 53174
+  },
+  {
+    "original": "shared/sounds/Lights_Turn_On.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/Lights_Turn_On.mp3",
+    "git_blob_sha1": "a3d3c735cf8fcfe8ae33e7f0183cfeee7fddcbbf",
+    "bytes": 88390
+  },
+  {
+    "original": "shared/sounds/Senpai_Dies.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/Senpai_Dies.mp3",
+    "git_blob_sha1": "e5749a1443bfee87162b982a6902b659cb189052",
+    "bytes": 159129
+  },
+  {
+    "original": "shared/sounds/badnoise1.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/badnoise1.mp3",
+    "git_blob_sha1": "f5adf4bca5f735d3e0e866866df81c743ae30d0b",
+    "bytes": 34480
+  },
+  {
+    "original": "shared/sounds/badnoise2.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/badnoise2.mp3",
+    "git_blob_sha1": "46840fbbe34f2a227684fc42986664cd8ba9f749",
+    "bytes": 34480
+  },
+  {
+    "original": "shared/sounds/badnoise3.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/badnoise3.mp3",
+    "git_blob_sha1": "bb671077b0ca7c3f584d347715b70afd9285b4a1",
+    "bytes": 34480
+  },
+  {
+    "original": "shared/sounds/carPass0.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/carPass0.mp3",
+    "git_blob_sha1": "2e58d4d949b27c864d829d12a94a008645d76e54",
+    "bytes": 54621
+  },
+  {
+    "original": "shared/sounds/carPass1.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/carPass1.mp3",
+    "git_blob_sha1": "734c996ddfc0f3a643ea6766c751c414c7c3b924",
+    "bytes": 60069
+  },
+  {
+    "original": "shared/sounds/clickText.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/clickText.mp3",
+    "git_blob_sha1": "05ad89603f1c575a3a3d9c432d87675b5b982169",
+    "bytes": 5888
+  },
+  {
+    "original": "shared/sounds/fnf_loss_sfx-pixel.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/fnf_loss_sfx-pixel.mp3",
+    "git_blob_sha1": "7446ec71f1a3307291af99aa50c07dec8a679a9e",
+    "bytes": 74226
+  },
+  {
+    "original": "shared/sounds/fnf_loss_sfx.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/fnf_loss_sfx.mp3",
+    "git_blob_sha1": "8d95560991e9fbd383d6b971e74d0761c790b232",
+    "bytes": 83302
+  },
+  {
+    "original": "shared/sounds/intro1-pixel.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/intro1-pixel.mp3",
+    "git_blob_sha1": "2f48f71d19212c7ac611440d05919a2548f558a1",
+    "bytes": 9155
+  },
+  {
+    "original": "shared/sounds/intro1.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/intro1.mp3",
+    "git_blob_sha1": "93e77a68ab5863c7c0d8d9e209503c1615c89ac3",
+    "bytes": 11426
+  },
+  {
+    "original": "shared/sounds/intro2-pixel.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/intro2-pixel.mp3",
+    "git_blob_sha1": "cf26e96f1289cd2315da2aa96096788c0e351daa",
+    "bytes": 9912
+  },
+  {
+    "original": "shared/sounds/intro2.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/intro2.mp3",
+    "git_blob_sha1": "7b956c7fb631d0f1f50da3dac5e0454579495163",
+    "bytes": 12051
+  },
+  {
+    "original": "shared/sounds/intro3-pixel.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/intro3-pixel.mp3",
+    "git_blob_sha1": "dc752546b3030dfa91494fcb6dfcabe9b6fd97d0",
+    "bytes": 9128
+  },
+  {
+    "original": "shared/sounds/intro3.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/intro3.mp3",
+    "git_blob_sha1": "51d656d1bcacda14894fef34af9c5160736e3284",
+    "bytes": 11582
+  },
+  {
+    "original": "shared/sounds/introGo-pixel.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/introGo-pixel.mp3",
+    "git_blob_sha1": "0a236ea011eaedacff8a14ef850c176649ec8faa",
+    "bytes": 21651
+  },
+  {
+    "original": "shared/sounds/introGo.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/introGo.mp3",
+    "git_blob_sha1": "fcb349e4810459e5ddd8f855b65cea7a8af28fe1",
+    "bytes": 13254
+  },
+  {
+    "original": "shared/sounds/missnote1.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/missnote1.mp3",
+    "git_blob_sha1": "a3fe0253f1c37ef5fcbefd49651e3562a04a0536",
+    "bytes": 68962
+  },
+  {
+    "original": "shared/sounds/missnote2.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/missnote2.mp3",
+    "git_blob_sha1": "e0384ca80bf54efce60705b1b24c996d063b3489",
+    "bytes": 68962
+  },
+  {
+    "original": "shared/sounds/missnote3.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/missnote3.mp3",
+    "git_blob_sha1": "fe119c9b67fbfc72546e4676afa3b20c41959665",
+    "bytes": 68962
+  },
+  {
+    "original": "shared/sounds/pixelText.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/pixelText.mp3",
+    "git_blob_sha1": "981d310fcd3fe130787897c4a371c8da23899d2e",
+    "bytes": 1793
+  },
+  {
+    "original": "shared/sounds/soundTest.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/soundTest.mp3",
+    "git_blob_sha1": "f625b1a7257106407f3fa404ce586f84082555a9",
+    "bytes": 320854
+  },
+  {
+    "original": "shared/sounds/sounds-go-here.txt",
+    "arquivo": "Assets/sounds/shared/sounds/sounds-go-here.txt",
+    "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "bytes": 0
+  },
+  {
+    "original": "shared/sounds/thunder_1.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/thunder_1.mp3",
+    "git_blob_sha1": "f0e4e030e78ecdea46e6f525415eb845d2c2f6af",
+    "bytes": 137925
+  },
+  {
+    "original": "shared/sounds/thunder_2.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/thunder_2.mp3",
+    "git_blob_sha1": "9b9592b3a9a728e8614b4ce045aa6ced37cb88d5",
+    "bytes": 274807
+  },
+  {
+    "original": "shared/sounds/train_passes.mp3",
+    "arquivo": "Assets/sounds/shared/sounds/train_passes.mp3",
+    "git_blob_sha1": "018f3fc39115a33eb3ba5762a99156dd85a55fd7",
+    "bytes": 277982
+  },
+  {
+    "original": "songs/blammed/Inst.mp3",
+    "arquivo": "Assets/music/songs/blammed/Inst.mp3",
+    "git_blob_sha1": "53ca95cb7c504d66347eb13cdee10e7af478acba",
+    "bytes": 4276766
+  },
+  {
+    "original": "songs/blammed/Voices.mp3",
+    "arquivo": "Assets/music/songs/blammed/Voices.mp3",
+    "git_blob_sha1": "80e0bdce46f85d29deec4ba1b7ebdc36d69f6e35",
+    "bytes": 1320257
+  },
+  {
+    "original": "songs/bopeebo/Inst.mp3",
+    "arquivo": "Assets/music/songs/bopeebo/Inst.mp3",
+    "git_blob_sha1": "593fe28fb4f3ea99dffc06376c1e982f6506fa21",
+    "bytes": 1507242
+  },
+  {
+    "original": "songs/bopeebo/Voices.mp3",
+    "arquivo": "Assets/music/songs/bopeebo/Voices.mp3",
+    "git_blob_sha1": "ebb468af12242bef23b23b4a1de463bfd812dc94",
+    "bytes": 758037
+  },
+  {
+    "original": "songs/cocoa/Inst.mp3",
+    "arquivo": "Assets/music/songs/cocoa/Inst.mp3",
+    "git_blob_sha1": "398ad18b7479380ad7d4b32ea9513be70e67b9ba",
+    "bytes": 4608000
+  },
+  {
+    "original": "songs/cocoa/Voices.mp3",
+    "arquivo": "Assets/music/songs/cocoa/Voices.mp3",
+    "git_blob_sha1": "61d02a3ee85e386ae345070fe490570ee16a49a4",
+    "bytes": 2304592
+  },
+  {
+    "original": "songs/dadbattle/Inst.mp3",
+    "arquivo": "Assets/music/songs/dadbattle/Inst.mp3",
+    "git_blob_sha1": "37a5752460d03aede3ff637444d5a5bdb9959032",
+    "bytes": 1583631
+  },
+  {
+    "original": "songs/dadbattle/Voices.mp3",
+    "arquivo": "Assets/music/songs/dadbattle/Voices.mp3",
+    "git_blob_sha1": "dde421c3380d48c73fdf76520f8b785f50d15aba",
+    "bytes": 3466970
+  },
+  {
+    "original": "songs/eggnog/Inst.mp3",
+    "arquivo": "Assets/music/songs/eggnog/Inst.mp3",
+    "git_blob_sha1": "978b89b7fb04fb4c09e4de2e78382eda6423f6dd",
+    "bytes": 3760320
+  },
+  {
+    "original": "songs/eggnog/Voices.mp3",
+    "arquivo": "Assets/music/songs/eggnog/Voices.mp3",
+    "git_blob_sha1": "2ccaf536c8e90c753f212103b42a2460be333945",
+    "bytes": 1880364
+  },
+  {
+    "original": "songs/fresh/Inst.mp3",
+    "arquivo": "Assets/music/songs/fresh/Inst.mp3",
+    "git_blob_sha1": "9b953c03202d702b7dc4d10439f54b1f3c20483b",
+    "bytes": 1641082
+  },
+  {
+    "original": "songs/fresh/Voices.mp3",
+    "arquivo": "Assets/music/songs/fresh/Voices.mp3",
+    "git_blob_sha1": "b469be2a834d33a4492cc309bd595a8ee3375d3e",
+    "bytes": 1640560
+  },
+  {
+    "original": "songs/high/Inst.mp3",
+    "arquivo": "Assets/music/songs/high/Inst.mp3",
+    "git_blob_sha1": "0c95f92afa1c3a66adad5203d6c8744be455dc26",
+    "bytes": 4224000
+  },
+  {
+    "original": "songs/high/Voices.mp3",
+    "arquivo": "Assets/music/songs/high/Voices.mp3",
+    "git_blob_sha1": "be3b7ba965e567ff82377b7f2cf8be0c54fee59e",
+    "bytes": 2112331
+  },
+  {
+    "original": "songs/milf/Inst.mp3",
+    "arquivo": "Assets/music/songs/milf/Inst.mp3",
+    "git_blob_sha1": "d2dad2d41562a7c4c5e1a3e5c57acef7a8e965b9",
+    "bytes": 4987200
+  },
+  {
+    "original": "songs/milf/Voices.mp3",
+    "arquivo": "Assets/music/songs/milf/Voices.mp3",
+    "git_blob_sha1": "6f4cb6fc04946c1b66c634e7837aff7b11292f32",
+    "bytes": 2493719
+  },
+  {
+    "original": "songs/monster/Inst.mp3",
+    "arquivo": "Assets/music/songs/monster/Inst.mp3",
+    "git_blob_sha1": "16ddf5cd1b52b159837928ccc14cd40442925891",
+    "bytes": 4003866
+  },
+  {
+    "original": "songs/monster/Voices.mp3",
+    "arquivo": "Assets/music/songs/monster/Voices.mp3",
+    "git_blob_sha1": "7db5db666ac0f499d8eb69dfd3d3e23c1a3476a8",
+    "bytes": 2136608
+  },
+  {
+    "original": "songs/philly/Inst.mp3",
+    "arquivo": "Assets/music/songs/philly/Inst.mp3",
+    "git_blob_sha1": "744e04d41adc38cf47727aa733875a97c579b272",
+    "bytes": 4059427
+  },
+  {
+    "original": "songs/philly/Voices.mp3",
+    "arquivo": "Assets/music/songs/philly/Voices.mp3",
+    "git_blob_sha1": "570742992322e42e8c7d706e80b44d1f86fd2a10",
+    "bytes": 4059427
+  },
+  {
+    "original": "songs/pico/Inst.mp3",
+    "arquivo": "Assets/music/songs/pico/Inst.mp3",
+    "git_blob_sha1": "27b7bf09d9595536671e463601d421097b60e5a2",
+    "bytes": 3392782
+  },
+  {
+    "original": "songs/pico/Voices.mp3",
+    "arquivo": "Assets/music/songs/pico/Voices.mp3",
+    "git_blob_sha1": "3b79aa568d01ca143d4004b3f9bec0de7089f870",
+    "bytes": 1116460
+  },
+  {
+    "original": "songs/roses/Inst.mp3",
+    "arquivo": "Assets/music/songs/roses/Inst.mp3",
+    "git_blob_sha1": "1cdb6236d4b1f7a37a6695637afc2ee210b84f01",
+    "bytes": 2224344
+  },
+  {
+    "original": "songs/roses/Voices.mp3",
+    "arquivo": "Assets/music/songs/roses/Voices.mp3",
+    "git_blob_sha1": "c064c4384702280b04c509b3e3541bebbc448fda",
+    "bytes": 1263864
+  },
+  {
+    "original": "songs/satin-panties/Inst.mp3",
+    "arquivo": "Assets/music/songs/satin-panties/Inst.mp3",
+    "git_blob_sha1": "330cbc56d33e8596b4e248aba97d516137e9405a",
+    "bytes": 1920592
+  },
+  {
+    "original": "songs/satin-panties/Voices.mp3",
+    "arquivo": "Assets/music/songs/satin-panties/Voices.mp3",
+    "git_blob_sha1": "30568141191a39aff69bad34ba03322f60a52e8b",
+    "bytes": 1920592
+  },
+  {
+    "original": "songs/senpai/Inst.mp3",
+    "arquivo": "Assets/music/songs/senpai/Inst.mp3",
+    "git_blob_sha1": "e13d0e402f2d52e987c0bfe4d7efef2ddcab34b5",
+    "bytes": 2031048
+  },
+  {
+    "original": "songs/senpai/Voices.mp3",
+    "arquivo": "Assets/music/songs/senpai/Voices.mp3",
+    "git_blob_sha1": "83d2b1599ecd1d7b33b83c416f6ae6088aa2ccaf",
+    "bytes": 1838304
+  },
+  {
+    "original": "songs/south/Inst.mp3",
+    "arquivo": "Assets/music/songs/south/Inst.mp3",
+    "git_blob_sha1": "6b9d91b83a705fe39824b2d38f37f2582e119f18",
+    "bytes": 3549517
+  },
+  {
+    "original": "songs/south/Voices.mp3",
+    "arquivo": "Assets/music/songs/south/Voices.mp3",
+    "git_blob_sha1": "8e1c06e930edebeb04938d6e2c26b692ef16adb2",
+    "bytes": 1136376
+  },
+  {
+    "original": "songs/spookeez/Inst.mp3",
+    "arquivo": "Assets/music/songs/spookeez/Inst.mp3",
+    "git_blob_sha1": "ee4577a3261060c01dd47784210d6664b02abba0",
+    "bytes": 2201383
+  },
+  {
+    "original": "songs/spookeez/Voices.mp3",
+    "arquivo": "Assets/music/songs/spookeez/Voices.mp3",
+    "git_blob_sha1": "854301d9b5a5796e7347977a57acce94aa63587d",
+    "bytes": 1177354
+  },
+  {
+    "original": "songs/test/Inst.mp3",
+    "arquivo": "Assets/music/songs/test/Inst.mp3",
+    "git_blob_sha1": "87d993241cb90c3b1541c9152661f5b0680e23e8",
+    "bytes": 4096320
+  },
+  {
+    "original": "songs/test/Voices.mp3",
+    "arquivo": "Assets/music/songs/test/Voices.mp3",
+    "git_blob_sha1": "962526634ab69adffe72bf3aad1b92fdf663047a",
+    "bytes": 408097
+  },
+  {
+    "original": "songs/thorns/Inst.mp3",
+    "arquivo": "Assets/music/songs/thorns/Inst.mp3",
+    "git_blob_sha1": "b1183a59544f76bfd598b77720b7216f6252b63e",
+    "bytes": 4244160
+  },
+  {
+    "original": "songs/thorns/Voices.mp3",
+    "arquivo": "Assets/music/songs/thorns/Voices.mp3",
+    "git_blob_sha1": "eb3a959b8c3337e4ff249de4f02532efd697b5fc",
+    "bytes": 4181760
+  },
+  {
+    "original": "songs/tutorial/Inst.mp3",
+    "arquivo": "Assets/music/songs/tutorial/Inst.mp3",
+    "git_blob_sha1": "473f008ca400ecf767b385fe19da08135df70324",
+    "bytes": 1072499
+  },
+  {
+    "original": "songs/winter-horrorland/Inst.mp3",
+    "arquivo": "Assets/music/songs/winter-horrorland/Inst.mp3",
+    "git_blob_sha1": "e515c8d481b0c7b9b377f44596947ee227c88c8e",
+    "bytes": 3282337
+  },
+  {
+    "original": "songs/winter-horrorland/Voices.mp3",
+    "arquivo": "Assets/music/songs/winter-horrorland/Voices.mp3",
+    "git_blob_sha1": "52ad132c91cfbbca5b34f1ac1267cf620467d58d",
+    "bytes": 1876354
+  },
+  {
+    "original": "sounds/cancelMenu.mp3",
+    "arquivo": "Assets/sounds/sounds/cancelMenu.mp3",
+    "git_blob_sha1": "c70e8cdb9d68e722502b91f4322c4360f87748df",
+    "bytes": 17762
+  },
+  {
+    "original": "sounds/confirmMenu.mp3",
+    "arquivo": "Assets/sounds/sounds/confirmMenu.mp3",
+    "git_blob_sha1": "345797a804252411965e199e95c9074163b3e7d7",
+    "bytes": 91950
+  },
+  {
+    "original": "sounds/scrollMenu.mp3",
+    "arquivo": "Assets/sounds/sounds/scrollMenu.mp3",
+    "git_blob_sha1": "8a5e866457ca621933d4098527cd300c7314eb2a",
+    "bytes": 17762
+  },
+  {
+    "original": "tutorial/tutorial_stuff_here.txt",
+    "arquivo": "Assets/other/tutorial/tutorial_stuff_here.txt",
+    "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "bytes": 0
+  },
+  {
+    "original": "week1/week1_stuff_here.txt",
+    "arquivo": "Assets/other/week1/week1_stuff_here.txt",
+    "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "bytes": 0
+  },
+  {
+    "original": "week2/images/Monster_Assets.png",
+    "arquivo": "Assets/characters/week2/images/Monster_Assets.png",
+    "git_blob_sha1": "10b7bbee9b3ab3ca157436201420a2df16029443",
+    "bytes": 1570346
+  },
+  {
+    "original": "week2/images/Monster_Assets.xml",
+    "arquivo": "Assets/characters/week2/images/Monster_Assets.xml",
+    "git_blob_sha1": "687d2944b5f19e7453ffb8e827e083f2e7a4eb2e",
+    "bytes": 14853
+  },
+  {
+    "original": "week2/images/halloween_bg.png",
+    "arquivo": "Assets/images/week2/images/halloween_bg.png",
+    "git_blob_sha1": "eb93a7fbafa5891c6d671e0b4817cadf48e114ad",
+    "bytes": 230462
+  },
+  {
+    "original": "week2/images/halloween_bg.xml",
+    "arquivo": "Assets/images/week2/images/halloween_bg.xml",
+    "git_blob_sha1": "fb08767895527001537f206964305f475b318757",
+    "bytes": 3046
+  },
+  {
+    "original": "week2/images/spooky_kids_assets.png",
+    "arquivo": "Assets/characters/week2/images/spooky_kids_assets.png",
+    "git_blob_sha1": "1400e96094ec484580ddb9b1a886b0ec0fcb24cc",
+    "bytes": 714454
+  },
+  {
+    "original": "week2/images/spooky_kids_assets.xml",
+    "arquivo": "Assets/characters/week2/images/spooky_kids_assets.xml",
+    "git_blob_sha1": "c8396e59d3251667cec0aa07cf009edacbb0bf51",
+    "bytes": 12390
+  },
+  {
+    "original": "week2/week2_stuff_here.txt",
+    "arquivo": "Assets/other/week2/week2_stuff_here.txt",
+    "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "bytes": 0
+  },
+  {
+    "original": "week3/images/Pico_FNF_assetss.png",
+    "arquivo": "Assets/characters/week3/images/Pico_FNF_assetss.png",
+    "git_blob_sha1": "3be996bb99816ee253fb6ea06e3b4f6b08d97a31",
+    "bytes": 1750438
+  },
+  {
+    "original": "week3/images/Pico_FNF_assetss.xml",
+    "arquivo": "Assets/characters/week3/images/Pico_FNF_assetss.xml",
+    "git_blob_sha1": "ee384317494eda10b80a307ec9afc27266df3207",
+    "bytes": 24093
+  },
+  {
+    "original": "week3/images/philly/behindTrain.png",
+    "arquivo": "Assets/images/week3/images/philly/behindTrain.png",
+    "git_blob_sha1": "889a9b24b2e598c533207df463401dc339af5333",
+    "bytes": 51391
+  },
+  {
+    "original": "week3/images/philly/city.png",
+    "arquivo": "Assets/images/week3/images/philly/city.png",
+    "git_blob_sha1": "13a068110ed6ef2cb81d8da4307a049ba338159b",
+    "bytes": 167048
+  },
+  {
+    "original": "week3/images/philly/sky.png",
+    "arquivo": "Assets/images/week3/images/philly/sky.png",
+    "git_blob_sha1": "ecc92949b8a6926c7b1b3feac159fcb9d2f5e04a",
+    "bytes": 438577
+  },
+  {
+    "original": "week3/images/philly/street.png",
+    "arquivo": "Assets/images/week3/images/philly/street.png",
+    "git_blob_sha1": "b3f8ad1435ce6bd323e83b3dc2239b5bcf7fbf57",
+    "bytes": 146849
+  },
+  {
+    "original": "week3/images/philly/train.png",
+    "arquivo": "Assets/images/week3/images/philly/train.png",
+    "git_blob_sha1": "95c65b23ffe5789c7f39be4d0c4770ffbe805740",
+    "bytes": 186831
+  },
+  {
+    "original": "week3/images/philly/win0.png",
+    "arquivo": "Assets/images/week3/images/philly/win0.png",
+    "git_blob_sha1": "eb69bbc891dae1d4962a46b86406a476764249fa",
+    "bytes": 30819
+  },
+  {
+    "original": "week3/images/philly/win1.png",
+    "arquivo": "Assets/images/week3/images/philly/win1.png",
+    "git_blob_sha1": "841544138b0ee57e1fc57ec9649285bfaedba07f",
+    "bytes": 30568
+  },
+  {
+    "original": "week3/images/philly/win2.png",
+    "arquivo": "Assets/images/week3/images/philly/win2.png",
+    "git_blob_sha1": "d98311087d9864175e8037b11315ecd220a12c6a",
+    "bytes": 31185
+  },
+  {
+    "original": "week3/images/philly/win3.png",
+    "arquivo": "Assets/images/week3/images/philly/win3.png",
+    "git_blob_sha1": "32cd05a45085a3a0f6fe3e8b808acd074ec1b39a",
+    "bytes": 30319
+  },
+  {
+    "original": "week3/images/philly/win4.png",
+    "arquivo": "Assets/images/week3/images/philly/win4.png",
+    "git_blob_sha1": "1dd046721040d37e169ff8c3691f28812184504d",
+    "bytes": 31128
+  },
+  {
+    "original": "week3/week3_stuff_here.txt",
+    "arquivo": "Assets/other/week3/week3_stuff_here.txt",
+    "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "bytes": 0
+  },
+  {
+    "original": "week4/images/Mom_Assets.png",
+    "arquivo": "Assets/characters/week4/images/Mom_Assets.png",
+    "git_blob_sha1": "c0526e4bb8d19ea4b699863c371acfe386fc0592",
+    "bytes": 1816373
+  },
+  {
+    "original": "week4/images/Mom_Assets.xml",
+    "arquivo": "Assets/characters/week4/images/Mom_Assets.xml",
+    "git_blob_sha1": "67eeb6b744c753516efdcf08cb0b35656b750f59",
+    "bytes": 8945
+  },
+  {
+    "original": "week4/images/bfCar.png",
+    "arquivo": "Assets/characters/week4/images/bfCar.png",
+    "git_blob_sha1": "29893f2c17d29d209668e8f3e921ad160453b47f",
+    "bytes": 1806271
+  },
+  {
+    "original": "week4/images/bfCar.xml",
+    "arquivo": "Assets/characters/week4/images/bfCar.xml",
+    "git_blob_sha1": "d7609606ab48ce7793ed412a83b6072d495028ca",
+    "bytes": 38250
+  },
+  {
+    "original": "week4/images/gfCar.png",
+    "arquivo": "Assets/characters/week4/images/gfCar.png",
+    "git_blob_sha1": "229be3a5fd2ceb0c8974aa5502d06ca3d1ffa2a8",
+    "bytes": 1943171
+  },
+  {
+    "original": "week4/images/gfCar.xml",
+    "arquivo": "Assets/characters/week4/images/gfCar.xml",
+    "git_blob_sha1": "f780fc5c3e8f742cfcce04252e2dc4b123c7a4eb",
+    "bytes": 5000
+  },
+  {
+    "original": "week4/images/limo/bgLimo.png",
+    "arquivo": "Assets/images/week4/images/limo/bgLimo.png",
+    "git_blob_sha1": "1112648027adb20b77faf95561103a2ff4476ca8",
+    "bytes": 859505
+  },
+  {
+    "original": "week4/images/limo/bgLimo.xml",
+    "arquivo": "Assets/images/week4/images/limo/bgLimo.xml",
+    "git_blob_sha1": "5bb0bbf4d9068e107bf85db129237f48f0fc060a",
+    "bytes": 794
+  },
+  {
+    "original": "week4/images/limo/dumb.png",
+    "arquivo": "Assets/images/week4/images/limo/dumb.png",
+    "git_blob_sha1": "321d8e270b4be6e89e3034cde0ae88a7c0ddc26c",
+    "bytes": 47055
+  },
+  {
+    "original": "week4/images/limo/fastCarLol.png",
+    "arquivo": "Assets/images/week4/images/limo/fastCarLol.png",
+    "git_blob_sha1": "2a42304463d6ca7bcd5610bf8784eb033eda0e31",
+    "bytes": 310592
+  },
+  {
+    "original": "week4/images/limo/limoDancer.png",
+    "arquivo": "Assets/images/week4/images/limo/limoDancer.png",
+    "git_blob_sha1": "5b2a27d872ce910ad199f89810d0b32354ae04e7",
+    "bytes": 642819
+  },
+  {
+    "original": "week4/images/limo/limoDancer.xml",
+    "arquivo": "Assets/images/week4/images/limo/limoDancer.xml",
+    "git_blob_sha1": "33620cc3985547e934217da2d756592adf4b898a",
+    "bytes": 4675
+  },
+  {
+    "original": "week4/images/limo/limoDrive.png",
+    "arquivo": "Assets/images/week4/images/limo/limoDrive.png",
+    "git_blob_sha1": "75fa2d63a3e01225a5b7dd889ee6c7bde39240ae",
+    "bytes": 607493
+  },
+  {
+    "original": "week4/images/limo/limoDrive.xml",
+    "arquivo": "Assets/images/week4/images/limo/limoDrive.xml",
+    "git_blob_sha1": "ec9f565ecc80aa3bbdf6a9b7cd9f9f877420bd7e",
+    "bytes": 515
+  },
+  {
+    "original": "week4/images/limo/limoOverlay.png",
+    "arquivo": "Assets/images/week4/images/limo/limoOverlay.png",
+    "git_blob_sha1": "d8c8648f7c9401c2600a1d216c60bd44076f0b48",
+    "bytes": 946605
+  },
+  {
+    "original": "week4/images/limo/limoSunset.png",
+    "arquivo": "Assets/images/week4/images/limo/limoSunset.png",
+    "git_blob_sha1": "9cebd8eb2f0f7098e7515bdbddab8f6ff2a53d9b",
+    "bytes": 1141336
+  },
+  {
+    "original": "week4/images/momCar.png",
+    "arquivo": "Assets/characters/week4/images/momCar.png",
+    "git_blob_sha1": "c0526e4bb8d19ea4b699863c371acfe386fc0592",
+    "bytes": 1816373
+  },
+  {
+    "original": "week4/images/momCar.xml",
+    "arquivo": "Assets/characters/week4/images/momCar.xml",
+    "git_blob_sha1": "188f4c5fbbc5cf262856009eb95842bec4c0de07",
+    "bytes": 8941
+  },
+  {
+    "original": "week4/week4_stuff_here.txt",
+    "arquivo": "Assets/other/week4/week4_stuff_here.txt",
+    "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "bytes": 0
+  },
+  {
+    "original": "week5/images/christmas/bfChristmas.png",
+    "arquivo": "Assets/characters/week5/images/christmas/bfChristmas.png",
+    "git_blob_sha1": "a5ad95dd122b5e0cabdfc181404d1daf22db0cde",
+    "bytes": 484746
+  },
+  {
+    "original": "week5/images/christmas/bfChristmas.xml",
+    "arquivo": "Assets/characters/week5/images/christmas/bfChristmas.xml",
+    "git_blob_sha1": "7f740b788e8d95efb09354c0530f4efaad92c664",
+    "bytes": 41586
+  },
+  {
+    "original": "week5/images/christmas/bgEscalator.png",
+    "arquivo": "Assets/images/week5/images/christmas/bgEscalator.png",
+    "git_blob_sha1": "f618ce2da5eaa6f7eed52c9bd57b7faaebbea5cb",
+    "bytes": 166108
+  },
+  {
+    "original": "week5/images/christmas/bgWalls.png",
+    "arquivo": "Assets/images/week5/images/christmas/bgWalls.png",
+    "git_blob_sha1": "7eae4c9fa89dee992983ae5c4ccce4c3dd618571",
+    "bytes": 935132
+  },
+  {
+    "original": "week5/images/christmas/bottomBop.png",
+    "arquivo": "Assets/images/week5/images/christmas/bottomBop.png",
+    "git_blob_sha1": "300dde07888a2adedffb38334896eedecd456764",
+    "bytes": 1009627
+  },
+  {
+    "original": "week5/images/christmas/bottomBop.xml",
+    "arquivo": "Assets/images/week5/images/christmas/bottomBop.xml",
+    "git_blob_sha1": "857312b16d0b9012ac05f7a33e87e5ad63a065e8",
+    "bytes": 2276
+  },
+  {
+    "original": "week5/images/christmas/christmasTree.png",
+    "arquivo": "Assets/images/week5/images/christmas/christmasTree.png",
+    "git_blob_sha1": "2845382a7cb512b9321a49c0b19c04d377910d72",
+    "bytes": 69663
+  },
+  {
+    "original": "week5/images/christmas/christmasWall.png",
+    "arquivo": "Assets/images/week5/images/christmas/christmasWall.png",
+    "git_blob_sha1": "9ed8e4460749efee61087d051a05df8e07868c9f",
+    "bytes": 840246
+  },
+  {
+    "original": "week5/images/christmas/evilBG.png",
+    "arquivo": "Assets/images/week5/images/christmas/evilBG.png",
+    "git_blob_sha1": "3cfd956ed50958d6f1a34b727051b81db794a0f4",
+    "bytes": 1230014
+  },
+  {
+    "original": "week5/images/christmas/evilSnow.png",
+    "arquivo": "Assets/images/week5/images/christmas/evilSnow.png",
+    "git_blob_sha1": "6744ba1b8add6e3e4e8327ebd48cc843f00ac08d",
+    "bytes": 17859
+  },
+  {
+    "original": "week5/images/christmas/evilTree.png",
+    "arquivo": "Assets/images/week5/images/christmas/evilTree.png",
+    "git_blob_sha1": "b5bfd9fba4da461c748588c39622639bd71a0983",
+    "bytes": 115115
+  },
+  {
+    "original": "week5/images/christmas/fgSnow.png",
+    "arquivo": "Assets/images/week5/images/christmas/fgSnow.png",
+    "git_blob_sha1": "606b0f9e9ba77d44508a687cd394273024d3c375",
+    "bytes": 10538
+  },
+  {
+    "original": "week5/images/christmas/gfChristmas.png",
+    "arquivo": "Assets/characters/week5/images/christmas/gfChristmas.png",
+    "git_blob_sha1": "a1384867a4824e8f6282e822e6d6b99cccd5cd39",
+    "bytes": 4805908
+  },
+  {
+    "original": "week5/images/christmas/gfChristmas.xml",
+    "arquivo": "Assets/characters/week5/images/christmas/gfChristmas.xml",
+    "git_blob_sha1": "36a6a9dfc7e4662ef824f79c0ff2a822099910f0",
+    "bytes": 4005
+  },
+  {
+    "original": "week5/images/christmas/gfChristmas_em.png",
+    "arquivo": "Assets/characters/week5/images/christmas/gfChristmas_em.png",
+    "git_blob_sha1": "751dcc1eb661345445ad481f8328f20fa7181644",
+    "bytes": 3088048
+  },
+  {
+    "original": "week5/images/christmas/gfChristmas_em.xml",
+    "arquivo": "Assets/characters/week5/images/christmas/gfChristmas_em.xml",
+    "git_blob_sha1": "0acbfd05e01e1bf8effe04eaa6d8f56d2a635057",
+    "bytes": 9034
+  },
+  {
+    "original": "week5/images/christmas/mom_dad_christmas_assets.png",
+    "arquivo": "Assets/characters/week5/images/christmas/mom_dad_christmas_assets.png",
+    "git_blob_sha1": "d5781d2a13c8255a3f0dd6adb8aab7af094dd7a8",
+    "bytes": 3263381
+  },
+  {
+    "original": "week5/images/christmas/mom_dad_christmas_assets.xml",
+    "arquivo": "Assets/characters/week5/images/christmas/mom_dad_christmas_assets.xml",
+    "git_blob_sha1": "4a14060bee1a5e0ee7dabb602fb4f3b8613c8e88",
+    "bytes": 5928
+  },
+  {
+    "original": "week5/images/christmas/mom_dad_christmas_assets2.png",
+    "arquivo": "Assets/characters/week5/images/christmas/mom_dad_christmas_assets2.png",
+    "git_blob_sha1": "2e32eec66b5b49fb132f17aa9e063eb0bb5bbbff",
+    "bytes": 2854995
+  },
+  {
+    "original": "week5/images/christmas/mom_dad_christmas_assets2.xml",
+    "arquivo": "Assets/characters/week5/images/christmas/mom_dad_christmas_assets2.xml",
+    "git_blob_sha1": "4c1f392e62987a819b3f50b48a3cc89302409561",
+    "bytes": 6956
+  },
+  {
+    "original": "week5/images/christmas/mom_dad_christmas_assets3.png",
+    "arquivo": "Assets/characters/week5/images/christmas/mom_dad_christmas_assets3.png",
+    "git_blob_sha1": "d7940da203d2c86c9b09ee928d3fc01e08cc4dff",
+    "bytes": 2531977
+  },
+  {
+    "original": "week5/images/christmas/mom_dad_christmas_assets3.xml",
+    "arquivo": "Assets/characters/week5/images/christmas/mom_dad_christmas_assets3.xml",
+    "git_blob_sha1": "33237768fd0d9b38644edea7acb15dff3fa34e58",
+    "bytes": 6827
+  },
+  {
+    "original": "week5/images/christmas/monsterChristmas.png",
+    "arquivo": "Assets/characters/week5/images/christmas/monsterChristmas.png",
+    "git_blob_sha1": "5f3df2168d563c6a86e374203109bdc6b2fda61f",
+    "bytes": 1261003
+  },
+  {
+    "original": "week5/images/christmas/monsterChristmas.xml",
+    "arquivo": "Assets/characters/week5/images/christmas/monsterChristmas.xml",
+    "git_blob_sha1": "a658a3d670fabf1c6aa47188643b3be4c2d606b4",
+    "bytes": 5730
+  },
+  {
+    "original": "week5/images/christmas/monsterChristmas2.png",
+    "arquivo": "Assets/characters/week5/images/christmas/monsterChristmas2.png",
+    "git_blob_sha1": "244eed6263f2acf7e9da18a4fb41de86a09433d0",
+    "bytes": 1314039
+  },
+  {
+    "original": "week5/images/christmas/monsterChristmas2.xml",
+    "arquivo": "Assets/characters/week5/images/christmas/monsterChristmas2.xml",
+    "git_blob_sha1": "af9d80230139072568fa0e2f57a6eed01486e9fd",
+    "bytes": 7246
+  },
+  {
+    "original": "week5/images/christmas/monsterChristmas3.png",
+    "arquivo": "Assets/characters/week5/images/christmas/monsterChristmas3.png",
+    "git_blob_sha1": "2f582d23bae23f9915784967e308788b088b4d1d",
+    "bytes": 594712
+  },
+  {
+    "original": "week5/images/christmas/monsterChristmas3.xml",
+    "arquivo": "Assets/characters/week5/images/christmas/monsterChristmas3.xml",
+    "git_blob_sha1": "be22554ac1fb7e02edaa10a38e55f4f9a57a075c",
+    "bytes": 2363
+  },
+  {
+    "original": "week5/images/christmas/santa.png",
+    "arquivo": "Assets/images/week5/images/christmas/santa.png",
+    "git_blob_sha1": "1e86c6dfd40c31cf7a8d9a073d14a553290d12ff",
+    "bytes": 1066130
+  },
+  {
+    "original": "week5/images/christmas/santa.xml",
+    "arquivo": "Assets/images/week5/images/christmas/santa.xml",
+    "git_blob_sha1": "32d8c089ee852c06f60106ecbf6b385ea363677c",
+    "bytes": 2232
+  },
+  {
+    "original": "week5/images/christmas/upperBop.png",
+    "arquivo": "Assets/images/week5/images/christmas/upperBop.png",
+    "git_blob_sha1": "c784d85aea8de1992b3aec5b00045caf7f73f787",
+    "bytes": 645807
+  },
+  {
+    "original": "week5/images/christmas/upperBop.xml",
+    "arquivo": "Assets/images/week5/images/christmas/upperBop.xml",
+    "git_blob_sha1": "9e767d61966ef6c5b26427de554e4a3c49f998cc",
+    "bytes": 2046
+  },
+  {
+    "original": "week5/week5_stuff_here.txt",
+    "arquivo": "Assets/other/week5/week5_stuff_here.txt",
+    "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "bytes": 0
+  },
+  {
+    "original": "week6/images/weeb/animatedEvilSchool.png",
+    "arquivo": "Assets/images/week6/images/weeb/animatedEvilSchool.png",
+    "git_blob_sha1": "46488d2a0bac94196f846c8ae2e71a0b0d1fd992",
+    "bytes": 289191
+  },
+  {
+    "original": "week6/images/weeb/animatedEvilSchool.xml",
+    "arquivo": "Assets/images/week6/images/weeb/animatedEvilSchool.xml",
+    "git_blob_sha1": "16ef58692386b2247fc1ea86a713acb599a22f7b",
+    "bytes": 3887
+  },
+  {
+    "original": "week6/images/weeb/bfPixel.png",
+    "arquivo": "Assets/characters/week6/images/weeb/bfPixel.png",
+    "git_blob_sha1": "42925d982eb97fdae465eae92a9bee05712023d0",
+    "bytes": 34788
+  },
+  {
+    "original": "week6/images/weeb/bfPixel.xml",
+    "arquivo": "Assets/characters/week6/images/weeb/bfPixel.xml",
+    "git_blob_sha1": "a3622d822dc3c8c91e0401d7d97eec3b088adb90",
+    "bytes": 11162
+  },
+  {
+    "original": "week6/images/weeb/bfPixelsDEAD.png",
+    "arquivo": "Assets/characters/week6/images/weeb/bfPixelsDEAD.png",
+    "git_blob_sha1": "71c4321e5229fd4986ebeeea7856093313bc16e7",
+    "bytes": 120013
+  },
+  {
+    "original": "week6/images/weeb/bfPixelsDEAD.xml",
+    "arquivo": "Assets/characters/week6/images/weeb/bfPixelsDEAD.xml",
+    "git_blob_sha1": "2d741ca688f8833731987e4c9f2664ac76907a62",
+    "bytes": 9974
+  },
+  {
+    "original": "week6/images/weeb/bfPortrait.png",
+    "arquivo": "Assets/characters/week6/images/weeb/bfPortrait.png",
+    "git_blob_sha1": "bad882a4d64ee3c92fae96ee9c514f4bbf3bb798",
+    "bytes": 9778
+  },
+  {
+    "original": "week6/images/weeb/bfPortrait.xml",
+    "arquivo": "Assets/characters/week6/images/weeb/bfPortrait.xml",
+    "git_blob_sha1": "503e912b82a6a0a54a84caec0c0edd681169f881",
+    "bytes": 1126
+  },
+  {
+    "original": "week6/images/weeb/bgFreaks.png",
+    "arquivo": "Assets/images/week6/images/weeb/bgFreaks.png",
+    "git_blob_sha1": "8ffa3223e46157900f4cae22dd205fda96615257",
+    "bytes": 101100
+  },
+  {
+    "original": "week6/images/weeb/bgFreaks.xml",
+    "arquivo": "Assets/images/week6/images/weeb/bgFreaks.xml",
+    "git_blob_sha1": "8e0ae99d8cd4d4569b8065c46f8ccc1f0b181ee9",
+    "bytes": 5211
+  },
+  {
+    "original": "week6/images/weeb/evilSchoolBG.png",
+    "arquivo": "Assets/images/week6/images/weeb/evilSchoolBG.png",
+    "git_blob_sha1": "df39681499b879c2ca610fad9086cbfef6951522",
+    "bytes": 12567
+  },
+  {
+    "original": "week6/images/weeb/evilSchoolFG.png",
+    "arquivo": "Assets/images/week6/images/weeb/evilSchoolFG.png",
+    "git_blob_sha1": "b0402326f38f96d2baca8285ef141766741969cd",
+    "bytes": 6220
+  },
+  {
+    "original": "week6/images/weeb/gfPixel.png",
+    "arquivo": "Assets/characters/week6/images/weeb/gfPixel.png",
+    "git_blob_sha1": "b298a13a59c82cba673db250b2e1e32e05dae2c3",
+    "bytes": 23907
+  },
+  {
+    "original": "week6/images/weeb/gfPixel.xml",
+    "arquivo": "Assets/characters/week6/images/weeb/gfPixel.xml",
+    "git_blob_sha1": "87b998c87f7ad326b68d13c5d5c402dadddfd788",
+    "bytes": 2414
+  },
+  {
+    "original": "week6/images/weeb/petals.png",
+    "arquivo": "Assets/images/week6/images/weeb/petals.png",
+    "git_blob_sha1": "ade1b5fd2220181f79489bbe7e412777efd8b5e3",
+    "bytes": 18969
+  },
+  {
+    "original": "week6/images/weeb/petals.xml",
+    "arquivo": "Assets/images/week6/images/weeb/petals.xml",
+    "git_blob_sha1": "2f24d1473d0869175d46af14973cbe7a324f7cdf",
+    "bytes": 4557
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/arrowEnds.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/arrowEnds.png",
+    "git_blob_sha1": "dd91e4eb8cc64cb44f0b965febf3d79e5c083532",
+    "bytes": 357
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/arrows-pixels.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/arrows-pixels.png",
+    "git_blob_sha1": "a443684327b409e3297d9456cb28afddd889b499",
+    "bytes": 4806
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/bad-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/bad-pixel.png",
+    "git_blob_sha1": "91001f645e92177d1827f6a52c21791a7a938e62",
+    "bytes": 418
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/combo-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/combo-pixel.png",
+    "git_blob_sha1": "f72c678f09d54147299fb8319f4a94eada341601",
+    "bytes": 417
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/date-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/date-pixel.png",
+    "git_blob_sha1": "9d1b3a38aff545dbfac75e4d9361408acd79f88e",
+    "bytes": 1055
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/dialogueBox-evil.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/dialogueBox-evil.png",
+    "git_blob_sha1": "5f0a445888c4b239a4aeb2201afb0f8c8012b7c5",
+    "bytes": 1425
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/dialogueBox-evil.xml",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/dialogueBox-evil.xml",
+    "git_blob_sha1": "94a1fb456b72ffe3b33d32f9921882462ab6b268",
+    "bytes": 1385
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/dialogueBox-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/dialogueBox-pixel.png",
+    "git_blob_sha1": "c7d88ff5f261031f981de2af93efac64700e6562",
+    "bytes": 7200
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/dialogueBox-pixel.xml",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/dialogueBox-pixel.xml",
+    "git_blob_sha1": "e0a1070a56a674e3b0ff591f864b4840b7077b0c",
+    "bytes": 680
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/dialogueBox-senpaiMad.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/dialogueBox-senpaiMad.png",
+    "git_blob_sha1": "5ed523897980965067f03e92360508c438422a86",
+    "bytes": 26689
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/dialogueBox-senpaiMad.xml",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/dialogueBox-senpaiMad.xml",
+    "git_blob_sha1": "4f247aa699a5ed9f4467ff163fd8a32c6ccc2bf5",
+    "bytes": 1050
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/good-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/good-pixel.png",
+    "git_blob_sha1": "a44147ee05f11bb955e1199f7568df3c3d457a3c",
+    "bytes": 396
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/hand_textbox.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/hand_textbox.png",
+    "git_blob_sha1": "8d472ae5969e405e973871ed8cb126177809fd0b",
+    "bytes": 260
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/num0-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/num0-pixel.png",
+    "git_blob_sha1": "45760ba41f32ab1ac4cdd287477fb3a157f66901",
+    "bytes": 189
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/num1-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/num1-pixel.png",
+    "git_blob_sha1": "46b6e1924d4bdbb4bd93b1b45ead7614201f57a0",
+    "bytes": 169
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/num2-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/num2-pixel.png",
+    "git_blob_sha1": "db8d6b48df88f9fda8ecfdd39088167e2caacd73",
+    "bytes": 220
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/num3-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/num3-pixel.png",
+    "git_blob_sha1": "2dd73cc505d731103dd9898a5474f8e58e2c90b2",
+    "bytes": 204
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/num4-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/num4-pixel.png",
+    "git_blob_sha1": "bd2b5cde5478aeec94ebf630667c8e4b77510331",
+    "bytes": 181
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/num5-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/num5-pixel.png",
+    "git_blob_sha1": "3cb566eb459a7d4da05018370e660ed79c5b1eee",
+    "bytes": 203
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/num6-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/num6-pixel.png",
+    "git_blob_sha1": "729f2c2cf4c86a45e8533e4a6dbf7a2da6884b08",
+    "bytes": 214
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/num7-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/num7-pixel.png",
+    "git_blob_sha1": "da16cffc97a0a3dd46ede0d951a394d156a82643",
+    "bytes": 197
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/num8-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/num8-pixel.png",
+    "git_blob_sha1": "9453c01bcdbe32c1e4cf71e3a5831fcbc291b654",
+    "bytes": 187
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/num9-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/num9-pixel.png",
+    "git_blob_sha1": "0305d7a36c88f2e34a15d48eb580c6bda3e12430",
+    "bytes": 176
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/ready-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/ready-pixel.png",
+    "git_blob_sha1": "88b0b6481142b4804f8464dd523016cb6409b77b",
+    "bytes": 1092
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/set-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/set-pixel.png",
+    "git_blob_sha1": "e6d41efe1db08560126aa209bcbec70e483a9511",
+    "bytes": 1068
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/shit-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/shit-pixel.png",
+    "git_blob_sha1": "2e9e9a566badf70b905bed10305c20e6b4ae3c00",
+    "bytes": 628
+  },
+  {
+    "original": "week6/images/weeb/pixelUI/sick-pixel.png",
+    "arquivo": "Assets/images/week6/images/weeb/pixelUI/sick-pixel.png",
+    "git_blob_sha1": "3b74379b1533505a4e0764e520a5e8c07bcb26bd",
+    "bytes": 553
+  },
+  {
+    "original": "week6/images/weeb/senpai.png",
+    "arquivo": "Assets/characters/week6/images/weeb/senpai.png",
+    "git_blob_sha1": "9fb986fe4785051d929d930b9fe71c6478e7f80a",
+    "bytes": 91334
+  },
+  {
+    "original": "week6/images/weeb/senpai.xml",
+    "arquivo": "Assets/characters/week6/images/weeb/senpai.xml",
+    "git_blob_sha1": "d8e532e4436d27e4f9ad60cc9d3ecf31a495c8b4",
+    "bytes": 14911
+  },
+  {
+    "original": "week6/images/weeb/senpaiCrazy.png",
+    "arquivo": "Assets/characters/week6/images/weeb/senpaiCrazy.png",
+    "git_blob_sha1": "c04a3b86eb35e9913c01bd11f6d013ae89822b33",
+    "bytes": 14142
+  },
+  {
+    "original": "week6/images/weeb/senpaiCrazy.xml",
+    "arquivo": "Assets/characters/week6/images/weeb/senpaiCrazy.xml",
+    "git_blob_sha1": "ae01ad839db96bc80d884a13432e40245ca5a75b",
+    "bytes": 19805
+  },
+  {
+    "original": "week6/images/weeb/senpaiPortrait.png",
+    "arquivo": "Assets/characters/week6/images/weeb/senpaiPortrait.png",
+    "git_blob_sha1": "fb9929027d13f2edb259fbd5f685d67b33a4aef6",
+    "bytes": 14440
+  },
+  {
+    "original": "week6/images/weeb/senpaiPortrait.xml",
+    "arquivo": "Assets/characters/week6/images/weeb/senpaiPortrait.xml",
+    "git_blob_sha1": "632d37de6fa0c366ac9c55707a853a1ec2c0f733",
+    "bytes": 1103
+  },
+  {
+    "original": "week6/images/weeb/spirit.png",
+    "arquivo": "Assets/characters/week6/images/weeb/spirit.png",
+    "git_blob_sha1": "7f916604ad097d6de50ce2331ccd3062554d515f",
+    "bytes": 217054
+  },
+  {
+    "original": "week6/images/weeb/spirit.txt",
+    "arquivo": "Assets/characters/week6/images/weeb/spirit.txt",
+    "git_blob_sha1": "c5d79cfa517c23f359e33be5372b8c6abde1d1e5",
+    "bytes": 2872
+  },
+  {
+    "original": "week6/images/weeb/spiritFaceForward.png",
+    "arquivo": "Assets/characters/week6/images/weeb/spiritFaceForward.png",
+    "git_blob_sha1": "48fc94488162fbddeecb9126ee8205cdc6254b91",
+    "bytes": 2014
+  },
+  {
+    "original": "week6/images/weeb/weebSchool.png",
+    "arquivo": "Assets/images/week6/images/weeb/weebSchool.png",
+    "git_blob_sha1": "f4aa7b5473397df3523b49d58f01e2a886b25d33",
+    "bytes": 4034
+  },
+  {
+    "original": "week6/images/weeb/weebSky.png",
+    "arquivo": "Assets/images/week6/images/weeb/weebSky.png",
+    "git_blob_sha1": "bac9df58900186b739c65a99ae1fe4190a3fad10",
+    "bytes": 2714
+  },
+  {
+    "original": "week6/images/weeb/weebStreet.png",
+    "arquivo": "Assets/images/week6/images/weeb/weebStreet.png",
+    "git_blob_sha1": "69df5fdb4df1a17809394bd62355f89ee865c4fe",
+    "bytes": 3885
+  },
+  {
+    "original": "week6/images/weeb/weebTrees.png",
+    "arquivo": "Assets/images/week6/images/weeb/weebTrees.png",
+    "git_blob_sha1": "a37f1af1005fe52cd9227f5d817dd96301fe8e83",
+    "bytes": 119590
+  },
+  {
+    "original": "week6/images/weeb/weebTrees.txt",
+    "arquivo": "Assets/images/week6/images/weeb/weebTrees.txt",
+    "git_blob_sha1": "7846c0084ddcd5c9b88b59dd4c37117a24811c9f",
+    "bytes": 529
+  },
+  {
+    "original": "week6/images/weeb/weebTreesBack.png",
+    "arquivo": "Assets/images/week6/images/weeb/weebTreesBack.png",
+    "git_blob_sha1": "92bcdd8f5b3154c284962ee4407eb4cbd3383d6b",
+    "bytes": 1465
+  },
+  {
+    "original": "week6/music/Lunchbox.mp3",
+    "arquivo": "Assets/music/week6/music/Lunchbox.mp3",
+    "git_blob_sha1": "8aeaa9b308971cf5277ff65be7adb3c15177e9be",
+    "bytes": 1181760
+  },
+  {
+    "original": "week6/music/LunchboxScary.mp3",
+    "arquivo": "Assets/music/week6/music/LunchboxScary.mp3",
+    "git_blob_sha1": "65c3b1fca0af8bf899d4bb242c89aa33900ae1bf",
+    "bytes": 275451
+  },
+  {
+    "original": "week6/music/gameOver-pixel.mp3",
+    "arquivo": "Assets/music/week6/music/gameOver-pixel.mp3",
+    "git_blob_sha1": "8c3e82bdd8feb4422240369c38160388a1096a21",
+    "bytes": 3072000
+  },
+  {
+    "original": "week6/music/gameOverEnd-pixel.mp3",
+    "arquivo": "Assets/music/week6/music/gameOverEnd-pixel.mp3",
+    "git_blob_sha1": "2f2182474204aecdb7be2a71a0fe7cfb15116365",
+    "bytes": 192000
+  },
+  {
+    "original": "week6/week6_stuff_here.txt",
+    "arquivo": "Assets/other/week6/week6_stuff_here.txt",
+    "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "bytes": 0
+  }
+]
